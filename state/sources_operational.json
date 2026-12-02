@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-02T01:50:41Z",
+  "atualizado_em": "2026-12-02T01:52:25Z",
   "sources": [
     {
       "category": "ia",
@@ -9,7 +9,7 @@
       "name": "arXiv cs.AI",
       "reliability": "alta",
       "verification": {
-        "how": "feed validado em 2026-12-02T01:50:41Z: HTTP 200, rss, última publicação 2026-12-01T05:00:00Z",
+        "how": "feed validado em 2026-12-02T01:52:25Z: HTTP 200, rss, última publicação 2026-12-01T05:00:00Z",
         "rss": "validado",
         "status": "aprovada_automatica",
         "terms": "nao_verificado"
@@ -23,7 +23,7 @@
       "name": "MIT Technology Review IA",
       "reliability": "alta",
       "verification": {
-        "how": "feed validado em 2026-12-02T01:50:41Z: HTTP 200, rss, última publicação 2026-12-01T15:00:00Z",
+        "how": "feed validado em 2026-12-02T01:52:25Z: HTTP 200, rss, última publicação 2026-12-01T15:00:00Z",
         "rss": "validado",
         "status": "aprovada_automatica",
         "terms": "nao_verificado"
@@ -37,7 +37,7 @@
       "name": "Ars Technica",
       "reliability": "media",
       "verification": {
-        "how": "feed validado em 2026-12-02T01:50:41Z: HTTP 200, rss, última publicação 2026-12-01T22:51:08Z",
+        "how": "feed validado em 2026-12-02T01:52:25Z: HTTP 200, rss, última publicação 2026-12-01T22:51:08Z",
         "rss": "validado",
         "status": "aprovada_automatica",
         "terms": "nao_verificado"
@@ -51,7 +51,7 @@
       "name": "The Verge",
       "reliability": "media",
       "verification": {
-        "how": "feed validado em 2026-12-02T01:50:41Z: HTTP 200, atom, última publicação 2026-12-01T22:59:01Z",
+        "how": "feed validado em 2026-12-02T01:52:25Z: HTTP 200, atom, última publicação 2026-12-01T22:59:01Z",
         "rss": "validado",
         "status": "aprovada_automatica",
         "terms": "nao_verificado"
@@ -65,7 +65,7 @@
       "name": "Agência Brasil",
       "reliability": "alta",
       "verification": {
-        "how": "feed validado em 2026-12-02T01:50:41Z: HTTP 200, rss, última publicação 2026-12-02T00:37:00Z",
+        "how": "feed validado em 2026-12-02T01:52:25Z: HTTP 200, rss, última publicação 2026-12-02T00:37:00Z",
         "rss": "validado",
         "status": "aprovada_automatica",
         "terms": "nao_verificado"
@@ -79,7 +79,7 @@
       "name": "Agência Senado",
       "reliability": "alta",
       "verification": {
-        "how": "feed validado em 2026-12-02T01:50:41Z: HTTP 200, rss, última publicação 2026-12-01T21:15:40Z",
+        "how": "feed validado em 2026-12-02T01:52:25Z: HTTP 200, rss, última publicação 2026-12-01T21:15:40Z",
         "rss": "validado",
         "status": "aprovada_automatica",
         "terms": "nao_verificado"
@@ -93,7 +93,7 @@
       "name": "CBIC",
       "reliability": "media",
       "verification": {
-        "how": "feed validado em 2026-12-02T01:50:41Z: HTTP 200, rss, última publicação 2026-12-01T23:09:37Z",
+        "how": "feed validado em 2026-12-02T01:52:25Z: HTTP 200, rss, última publicação 2026-12-01T23:09:37Z",
         "rss": "validado",
         "status": "aprovada_automatica",
         "terms": "nao_verificado"
@@ -107,7 +107,7 @@
       "name": "SindusCon-SP",
       "reliability": "media",
       "verification": {
-        "how": "feed validado em 2026-12-02T01:50:41Z: HTTP 200, rss, última publicação 2026-12-01T14:29:26Z",
+        "how": "feed validado em 2026-12-02T01:52:25Z: HTTP 200, rss, última publicação 2026-12-01T14:29:26Z",
         "rss": "validado",
         "status": "aprovada_automatica",
         "terms": "nao_verificado"
@@ -121,7 +121,7 @@
       "name": "Ministério da Saúde",
       "reliability": "alta",
       "verification": {
-        "how": "feed validado em 2026-12-02T01:50:41Z: HTTP 200, atom, última publicação 2026-11-30T23:28:17Z",
+        "how": "feed validado em 2026-12-02T01:52:25Z: HTTP 200, atom, última publicação 2026-11-30T19:07:27Z",
         "rss": "validado",
         "status": "aprovada_automatica",
         "terms": "nao_verificado"
@@ -135,7 +135,7 @@
       "name": "BBC News Mundo/World",
       "reliability": "alta",
       "verification": {
-        "how": "feed validado em 2026-12-02T01:50:41Z: HTTP 200, rss, última publicação 2026-12-01T22:32:29Z",
+        "how": "feed validado em 2026-12-02T01:52:25Z: HTTP 200, rss, última publicação 2026-12-01T22:32:29Z",
         "rss": "validado",
         "status": "aprovada_automatica",
         "terms": "nao_verificado"
@@ -149,7 +149,7 @@
       "name": "ONU News",
       "reliability": "alta",
       "verification": {
-        "how": "feed validado em 2026-12-02T01:50:41Z: HTTP 200, rss, última publicação 2026-12-01T12:00:00Z",
+        "how": "feed validado em 2026-12-02T01:52:25Z: HTTP 200, rss, última publicação 2026-12-01T12:00:00Z",
         "rss": "validado",
         "status": "aprovada_automatica",
         "terms": "nao_verificado"
@@ -163,7 +163,7 @@
       "name": "The Guardian Culture",
       "reliability": "alta",
       "verification": {
-        "how": "feed validado em 2026-12-02T01:50:41Z: HTTP 200, rss, última publicação 2026-12-01T21:38:42Z",
+        "how": "feed validado em 2026-12-02T01:52:25Z: HTTP 200, rss, última publicação 2026-12-01T21:38:42Z",
         "rss": "validado",
         "status": "aprovada_automatica",
         "terms": "nao_verificado"
