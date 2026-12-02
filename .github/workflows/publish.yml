@@ -53,13 +53,13 @@ jobs:
             plain) python3 scripts/build_site.py ;;
             *) echo "modo inesperado"; exit 1 ;;
           esac
-      - name: publicar no Cloudflare Pages
+      - name: publicar no Cloudflare Workers (Static Assets)
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
-          test -n "$CLOUDFLARE_API_TOKEN" || { echo "secret ausente: nada publicado"; exit 1; }
-          npx --yes wrangler@3 pages deploy site --project-name radar --branch main --commit-dirty=true
+          test -n "$CLOUDFLARE_API_TOKEN" && test -n "$CLOUDFLARE_ACCOUNT_ID" || { echo "secret ausente: nada publicado"; exit 1; }
+          npx --yes wrangler@4 deploy
       - name: verificar a publicação (anônimo)
         id: verify
         if: ${{ vars.RADAR_URL != '' }}
@@ -71,7 +71,7 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           python3 scripts/build_site.py --shell
-          npx --yes wrangler@3 pages deploy site --project-name radar --branch main --commit-dirty=true
+          npx --yes wrangler@4 deploy
       - name: registrar publicação
         run: |
           D=$(python3 -c "import glob,os;print(sorted(os.path.basename(p) for p in glob.glob('data/editions/*'))[-1])")

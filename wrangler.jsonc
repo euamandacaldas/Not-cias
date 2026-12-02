@@ -1,0 +1,11 @@
+{
+  // Worker "radar" com Static Assets (substitui o Cloudflare Pages). O nome precisa ser igual ao do Worker já criado no painel.
+  "name": "radar",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": "./site",
+    "not_found_handling": "none"      // arquivo inexistente (ex.: /data.json no modo cifrado) responde 404
+  },
+  "workers_dev": true,                // mantém https://radar.<subdomínio>.workers.dev
+  "preview_urls": false               // sem URLs de pré-visualização por versão (menos superfície pública)
+}

@@ -146,7 +146,7 @@ class T3_GuardaDeImplantacao(unittest.TestCase):
         for s in ("", "curta"): self.assertEqual(dg.decidir({"RADAR_PROTECAO_VALIDADA": "true", "RADAR_PROTECAO_TIPO": "senha", "RADAR_PASSPHRASE": s})[0], "shell")
     def test_senha_valida_publica_cifrado(self): self.assertEqual(dg.decidir({"RADAR_PROTECAO_VALIDADA": "true", "RADAR_PROTECAO_TIPO": "senha", "RADAR_PASSPHRASE": self.PASS})[0], "encrypted")
     def test_access_exige_comprovacao_por_sondagem_anonima(self):
-        env = {"RADAR_PROTECAO_VALIDADA": "true", "RADAR_PROTECAO_TIPO": "access", "RADAR_URL": "https://radar.pages.dev"}
+        env = {"RADAR_PROTECAO_VALIDADA": "true", "RADAR_PROTECAO_TIPO": "access", "RADAR_URL": "https://radar.acaldaspsi.workers.dev"}
         self.assertEqual(dg.decidir(env, lambda u: 302)[0], "plain"); self.assertEqual(dg.decidir(env, lambda u: 200)[0], "shell")
         self.assertEqual(dg.decidir(env, lambda u: 302 if u.endswith("/") else 200)[0], "shell")  # página protegida mas /data.json aberto
         self.assertEqual(dg.decidir(env, lambda u: None)[0], "shell"); self.assertEqual(dg.decidir({k: v for k, v in env.items() if k != "RADAR_URL"})[0], "shell")
@@ -288,6 +288,21 @@ class T6_HistoricoNavegavel(unittest.TestCase):
     def test_versoes_publicadas_sao_imutaveis(self):
         with self.assertRaises(FileExistsError): lib.save_edition(f"{ROOT}/data", lib.read_json(f"{ROOT}/data/editions/2026-12-02/edition.v1.json"))
 
+class T9_WorkersStaticAssets(unittest.TestCase):
+    def cfg(self): return json.loads(re.sub(r"^\s*//.*$|\s//[^\"\n]*$", "", open(f"{ROOT}/wrangler.jsonc", encoding="utf-8").read(), flags=re.M))
+    def test_wrangler_aponta_para_o_worker_existente_e_para_site(self):
+        c = self.cfg(); self.assertEqual(c["name"], "radar"); self.assertEqual(c["assets"]["directory"], "./site"); self.assertNotIn("main", c)  # só assets, sem código de Worker
+        self.assertIs(c["preview_urls"], False); self.assertIs(c["workers_dev"], True); self.assertEqual(c["assets"]["not_found_handling"], "none")
+    def test_publish_usa_wrangler_deploy_e_nao_pages(self):
+        t = open(f"{ROOT}/.github/workflows/publish.yml", encoding="utf-8").read()
+        self.assertNotIn("pages deploy", t); self.assertEqual(t.count("wrangler@4 deploy"), 2)  # publicação e reversão para a casca
+        self.assertNotIn("--project-name", t); self.assertIn("CLOUDFLARE_ACCOUNT_ID", t)
+    def test_template_nao_vai_como_asset_e_dados_continuam_fora_do_git(self):
+        self.assertIn("template.html", open(f"{ROOT}/site/.assetsignore").read()); self.assertIn("site/data.json", open(f"{ROOT}/.gitignore").read())
+    def test_modo_cifrado_nao_gera_data_json_que_o_worker_serviria(self):
+        d = clone(); r = run(d, "scripts/build_site.py", "--encrypt", "--now", "2026-12-02T11:00:00Z", env=dict(os.environ, RADAR_PASSPHRASE="senha de teste bem longa 2026")); self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertEqual(sorted(os.listdir(d + "/site/archive")), ["2026-12-02.enc.json"]); self.assertFalse(os.path.exists(d + "/site/data.json"))
+        self.assertTrue(os.path.exists(d + "/site/_headers") and os.path.exists(d + "/site/.assetsignore"))
 class T8_Producao(unittest.TestCase):
     def test_estimativa_de_minutos_do_actions_cabe_na_franquia_com_folga(self):
         import estimate_actions_cost as ec; r = ec.estimar(ROOT); self.assertLessEqual(r["total_min_mes"], r["limite_alvo"], r)

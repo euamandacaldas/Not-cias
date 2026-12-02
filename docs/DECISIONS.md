@@ -4,7 +4,7 @@
 - D-03 Publicacao 08h BRT = 11:00 UTC, gate no servidor (build_site/publishable), multi-slot idempotente.
 - D-04 Testar tarefa em nuvem Claude Code primeiro, depois Cowork. Pendente: depende do usuario.
 - D-05 Escrita so neste repo, so em claude/*; main protegido.
-- D-06 Cloudflare Pages + Access (plano B: artefato privado do Claude). Protecao NAO validada.
+- D-06 Cloudflare Workers com Static Assets (substituiu Pages) + Access (plano B: artefato privado do Claude). Protecao NAO validada.
 - D-07 Travas: creditos extras OFF, sem cartao no GitHub, sem chave de API; consumo medido manualmente.
 - Notas: sem banco; sem claude -p/Agent SDK (pool de uso incerto); GitHub Pages privado exige plano pago.
 - Identidade: sem verde em nenhuma forma; cores só como tokens CSS; status positivo = azul + ícone + texto (teste automático).
