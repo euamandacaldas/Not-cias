@@ -1,0 +1,29 @@
+{
+  "_nota": "Endereços de página inicial de veículos conhecidos. 'feed_hints' são PALPITES a serem testados pelo script de descoberta (não são afirmados como verdadeiros). Só viram 'operacional' depois de validados em execução real (GitHub Actions).",
+  "candidates": [
+    {"id": "arxiv-cs-ai", "name": "arXiv cs.AI", "category": "ia", "homepage": "https://arxiv.org/list/cs.AI/recent", "feed_hints": ["https://rss.arxiv.org/rss/cs.AI"], "kind": "primaria_cientifica", "reliability": "alta"},
+    {"id": "techcrunch-ia", "name": "TechCrunch IA", "category": "ia", "homepage": "https://techcrunch.com/category/artificial-intelligence/", "feed_hints": ["https://techcrunch.com/category/artificial-intelligence/feed/"], "kind": "imprensa", "reliability": "media"},
+    {"id": "mit-tr-ia", "name": "MIT Technology Review IA", "category": "ia", "homepage": "https://www.technologyreview.com/topic/artificial-intelligence/", "feed_hints": ["https://www.technologyreview.com/topic/artificial-intelligence/feed"], "kind": "imprensa", "reliability": "alta"},
+    {"id": "ars-technica", "name": "Ars Technica", "category": "tec", "homepage": "https://arstechnica.com/", "feed_hints": ["https://feeds.arstechnica.com/arstechnica/index"], "kind": "imprensa", "reliability": "media"},
+    {"id": "the-verge", "name": "The Verge", "category": "tec", "homepage": "https://www.theverge.com/", "feed_hints": ["https://www.theverge.com/rss/index.xml"], "kind": "imprensa", "reliability": "media"},
+    {"id": "agencia-brasil-geral", "name": "Agência Brasil", "category": "eco", "homepage": "https://agenciabrasil.ebc.com.br/", "feed_hints": ["https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml"], "kind": "agencia_publica", "reliability": "alta"},
+    {"id": "bcb", "name": "Banco Central do Brasil", "category": "eco", "homepage": "https://www.bcb.gov.br/", "feed_hints": [], "kind": "oficial", "reliability": "alta"},
+    {"id": "ibge-noticias", "name": "IBGE Agência de Notícias", "category": "eco", "homepage": "https://agenciadenoticias.ibge.gov.br/", "feed_hints": [], "kind": "oficial", "reliability": "alta"},
+    {"id": "agencia-senado", "name": "Agência Senado", "category": "trab", "homepage": "https://www12.senado.leg.br/noticias", "feed_hints": [], "kind": "oficial", "reliability": "alta"},
+    {"id": "agencia-camara", "name": "Agência Câmara de Notícias", "category": "trab", "homepage": "https://www.camara.leg.br/noticias/", "feed_hints": [], "kind": "oficial", "reliability": "alta"},
+    {"id": "mte", "name": "Ministério do Trabalho e Emprego", "category": "rh", "homepage": "https://www.gov.br/trabalho-e-emprego/pt-br", "feed_hints": [], "kind": "oficial", "reliability": "alta"},
+    {"id": "tst", "name": "Tribunal Superior do Trabalho", "category": "rh", "homepage": "https://www.tst.jus.br/", "feed_hints": [], "kind": "oficial", "reliability": "alta"},
+    {"id": "apa-news", "name": "American Psychological Association", "category": "psi", "homepage": "https://www.apa.org/news", "feed_hints": [], "kind": "entidade", "reliability": "alta"},
+    {"id": "nimh-news", "name": "NIMH", "category": "psi", "homepage": "https://www.nimh.nih.gov/news", "feed_hints": [], "kind": "oficial", "reliability": "alta"},
+    {"id": "cbic", "name": "CBIC", "category": "civil", "homepage": "https://cbic.org.br/", "feed_hints": [], "kind": "entidade", "reliability": "media"},
+    {"id": "sinduscon-sp", "name": "SindusCon-SP", "category": "civil", "homepage": "https://sindusconsp.com.br/", "feed_hints": [], "kind": "entidade", "reliability": "media"},
+    {"id": "ms-noticias", "name": "Ministério da Saúde", "category": "saude", "homepage": "https://www.gov.br/saude/pt-br/assuntos/noticias", "feed_hints": [], "kind": "oficial", "reliability": "alta"},
+    {"id": "who-news", "name": "OMS", "category": "saude", "homepage": "https://www.who.int/news", "feed_hints": ["https://www.who.int/rss-feeds/news-english.xml"], "kind": "oficial", "reliability": "alta"},
+    {"id": "agencia-fapesp", "name": "Agência FAPESP", "category": "saude", "homepage": "https://agencia.fapesp.br/", "feed_hints": [], "kind": "entidade", "reliability": "alta"},
+    {"id": "bbc-world", "name": "BBC News Mundo/World", "category": "geo", "homepage": "https://www.bbc.com/news/world", "feed_hints": ["https://feeds.bbci.co.uk/news/world/rss.xml"], "kind": "imprensa", "reliability": "alta"},
+    {"id": "un-news", "name": "ONU News", "category": "geo", "homepage": "https://news.un.org/en/", "feed_hints": ["https://news.un.org/feed/subscribe/en/news/all/rss.xml"], "kind": "oficial", "reliability": "alta"},
+    {"id": "dw", "name": "Deutsche Welle", "category": "geo", "homepage": "https://www.dw.com/en/top-stories/s-9097", "feed_hints": [], "kind": "imprensa", "reliability": "alta"},
+    {"id": "guardian-culture", "name": "The Guardian Culture", "category": "cult", "homepage": "https://www.theguardian.com/culture", "feed_hints": ["https://www.theguardian.com/culture/rss"], "kind": "imprensa", "reliability": "alta"},
+    {"id": "bbc-culture", "name": "BBC Culture", "category": "cult", "homepage": "https://www.bbc.com/culture", "feed_hints": [], "kind": "imprensa", "reliability": "alta"}
+  ]
+}

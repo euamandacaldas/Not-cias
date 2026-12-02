@@ -1,0 +1,581 @@
+{
+  "ambiente": "sessão de desenvolvimento do Claude (sem acesso a GitHub, Actions ou fontes externas)",
+  "casos": [
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_edicao_do_dia_seguinte_com_item_enfileirado_ontem_nao_da_keyerror"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_item_sem_dados_de_origem_usa_meta_da_fila_ou_marcador_e_nao_quebra"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_lotes_18h_23h_04h_atravessam_a_meia_noite_com_os_mesmos_itens"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_branch_nao_pode_se_autoaprovar_nem_alterar_roteiro_publicado_nem_apagar"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_branch_que_altera_script_de_validacao_e_reprovado_e_o_codigo_dele_nunca_executa"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_branch_que_toca_workflow_config_prompt_schema_ou_testes_e_reprovado"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_dados_de_coleta_existentes_nao_podem_ser_reescritos_pelo_lote"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_fila_do_branch_e_mesclada_sem_apagar_o_que_o_main_ganhou_depois"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_lote_legitimo_e_integrado_pelo_codigo_do_main"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_symlink_e_extensoes_executaveis_dentro_de_content_sao_reprovados"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_workflow_de_integracao_roda_do_main_e_nunca_executa_o_branch"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_access_exige_comprovacao_por_sondagem_anonima"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_casca_cifrada_abre_com_a_senha_e_ainda_assim_nao_tem_conteudo"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_casca_cifrada_permite_testar_a_senha_sem_dados_reais"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_casca_nao_contem_nenhum_conteudo_real"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_encrypt_sem_senha_falha_em_vez_de_cair_em_texto_claro"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_sem_variaveis_so_a_casca"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_senha_ausente_ou_curta_nunca_publica_texto_claro"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_senha_valida_publica_cifrado"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_validada_sem_tipo_ou_tipo_invalido_nao_libera"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_validada_true_mas_configuracao_insuficiente_gera_aviso_e_so_a_casca"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_verificacao_pos_deploy_detecta_exposicao"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_workflow_usa_o_guard_e_nao_tem_deploy_de_conteudo_fora_do_case"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_atraso_e_medido_pela_primeira_publicacao_e_sinalizado"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_casca_nao_conta_como_publicacao_e_duplicata_so_vale_com_conteudo"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_nao_promete_pontualidade_absoluta"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_portao_de_horario_continua_valendo"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_primeiro_slot_comeca_antes_das_08h_e_espera_ate_11_00_utc"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_slot_redundante_nao_sobrescreve_a_primeira_publicacao"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_aprovacao_vale_so_para_a_versao_aprovada"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_config_exige_acesso_direto_em_legislacao_saude_ciencia"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_evidencia_direta_com_trecho_literal_confirma_e_arquivo_alterado_derruba"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_fonte_com_conteudo_insuficiente_nao_vira_evidencia"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_materiais_fora_de_dominio_critico_seguem_a_regra_anterior"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_nao_aprova_material_bloqueado"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_resumo_de_ferramenta_nao_aprova_afirmacao_essencial_de_legislacao"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_saude_e_inferida_pela_categoria"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_trecho_que_nao_esta_no_arquivo_nao_confirma"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_tres_conceitos_sao_separados_e_aprovacao_humana_e_ato_proprio"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_arquivo_por_data_traz_versoes_materiais_e_todos_os_roteiros"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_edicao_anterior_continua_acessivel_quando_ha_uma_nova"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_historico_cifrado_nao_vaza_texto_claro_e_abre_com_a_chave"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_versoes_publicadas_sao_imutaveis"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_finish_apto_conclui_e_nao_apto_bloqueia_e_reabre"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_lease_vencido_mantem_etapa_e_nao_perde_rascunho"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_lote_seguinte_nao_pega_itens_novos_da_etapa_anterior"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_merge_da_fila_preserva_itens_coletados_depois_do_branch"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_nao_pula_etapa_nem_conclui_antes_da_final"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_nenhum_script_de_producao_conclui_item_sem_passar_pela_validacao"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_prompt_dos_lotes_usa_queue_ctl_e_etapas"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_sem_filtro_termina_o_que_foi_comecado_antes_de_abrir_item_novo"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_deploy_nao_usa_variavel_de_protecao_como_unica_barreira"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_estimativa_de_minutos_do_actions_cabe_na_franquia_com_folga"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_gitignore_cobre_saidas_do_site_e_segredos"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_nenhum_workflow_usa_segredo_de_ia_ou_api_paga"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_todos_os_workflows_tem_timeout_concorrencia_ou_permissao_minima"
+    },
+    {
+      "arquivo": "test_correcoes",
+      "resultado": "ok",
+      "teste": "test_tutorial_cobre_os_pontos_criticos"
+    },
+    {
+      "arquivo": "test_discovery",
+      "resultado": "ok",
+      "teste": "test_autodescoberta_pela_pagina_inicial"
+    },
+    {
+      "arquivo": "test_discovery",
+      "resultado": "ok",
+      "teste": "test_catalogo_de_candidatas_cobre_as_dez_categorias_com_2_ou_mais"
+    },
+    {
+      "arquivo": "test_discovery",
+      "resultado": "ok",
+      "teste": "test_feed_valido_vira_operacional_com_metricas"
+    },
+    {
+      "arquivo": "test_discovery",
+      "resultado": "ok",
+      "teste": "test_feed_vazio_ou_quebrado_ou_velho_e_rejeitado"
+    },
+    {
+      "arquivo": "test_discovery",
+      "resultado": "ok",
+      "teste": "test_html_no_lugar_de_feed_e_rejeitado"
+    },
+    {
+      "arquivo": "test_discovery",
+      "resultado": "ok",
+      "teste": "test_palpite_404_permanece_candidata_com_erro_registrado"
+    },
+    {
+      "arquivo": "test_discovery",
+      "resultado": "ok",
+      "teste": "test_servidor_fora_do_ar_nao_derruba_a_execucao"
+    },
+    {
+      "arquivo": "test_pipeline",
+      "resultado": "ok",
+      "teste": "test_interrupcao_com_lease_expirado_retoma_sem_perder_item"
+    },
+    {
+      "arquivo": "test_pipeline",
+      "resultado": "ok",
+      "teste": "test_item_invalido_e_isolado_sem_derrubar_o_lote"
+    },
+    {
+      "arquivo": "test_pipeline",
+      "resultado": "ok",
+      "teste": "test_recuperacao_apos_arquivo_de_estado_corrompido"
+    },
+    {
+      "arquivo": "test_pipeline",
+      "resultado": "ok",
+      "teste": "test_reexecucao_do_pipeline_nao_duplica_a_fila"
+    },
+    {
+      "arquivo": "test_radar",
+      "resultado": "ok",
+      "teste": "test_source_failure_isolated"
+    },
+    {
+      "arquivo": "test_radar",
+      "resultado": "ok",
+      "teste": "test_followup_is_not_duplicate"
+    },
+    {
+      "arquivo": "test_radar",
+      "resultado": "ok",
+      "teste": "test_four_levels"
+    },
+    {
+      "arquivo": "test_radar",
+      "resultado": "ok",
+      "teste": "test_immutable_and_correction"
+    },
+    {
+      "arquivo": "test_radar",
+      "resultado": "ok",
+      "teste": "test_publish_gate"
+    },
+    {
+      "arquivo": "test_radar",
+      "resultado": "ok",
+      "teste": "test_gate"
+    },
+    {
+      "arquivo": "test_radar",
+      "resultado": "ok",
+      "teste": "test_invalid_source_zero"
+    },
+    {
+      "arquivo": "test_radar",
+      "resultado": "ok",
+      "teste": "test_unknown_links_flagged"
+    },
+    {
+      "arquivo": "test_radar",
+      "resultado": "ok",
+      "teste": "test_interrupt_resume_no_dup"
+    },
+    {
+      "arquivo": "test_radar",
+      "resultado": "ok",
+      "teste": "test_retries_then_fail"
+    },
+    {
+      "arquivo": "test_radar",
+      "resultado": "ok",
+      "teste": "test_rejects_bad"
+    },
+    {
+      "arquivo": "test_reliability",
+      "resultado": "ok",
+      "teste": "test_afirmacao_essencial_sem_evidencia_bloqueia"
+    },
+    {
+      "arquivo": "test_reliability",
+      "resultado": "ok",
+      "teste": "test_aviso_de_conflito_obrigatorio_no_roteiro"
+    },
+    {
+      "arquivo": "test_reliability",
+      "resultado": "ok",
+      "teste": "test_checagem_dentro_do_roteiro_e_bloqueada"
+    },
+    {
+      "arquivo": "test_reliability",
+      "resultado": "ok",
+      "teste": "test_divergencia_so_se_resolve_com_fonte_primaria"
+    },
+    {
+      "arquivo": "test_reliability",
+      "resultado": "ok",
+      "teste": "test_dois_secundarios_sem_origem_independente_nao_corroboram"
+    },
+    {
+      "arquivo": "test_reliability",
+      "resultado": "ok",
+      "teste": "test_evidencia_contraditoria_gera_divergencia_e_bloqueia"
+    },
+    {
+      "arquivo": "test_reliability",
+      "resultado": "ok",
+      "teste": "test_fonte_nao_acessada_nao_sustenta"
+    },
+    {
+      "arquivo": "test_reliability",
+      "resultado": "ok",
+      "teste": "test_limiar_de_acesso_configuravel"
+    },
+    {
+      "arquivo": "test_reliability",
+      "resultado": "ok",
+      "teste": "test_link_fora_das_fontes_e_bloqueado"
+    },
+    {
+      "arquivo": "test_reliability",
+      "resultado": "ok",
+      "teste": "test_opiniao_nao_vira_fato"
+    },
+    {
+      "arquivo": "test_reliability",
+      "resultado": "ok",
+      "teste": "test_roteiro_novo_exige_revalidacao"
+    },
+    {
+      "arquivo": "test_reliability",
+      "resultado": "ok",
+      "teste": "test_status_digitado_a_mao_e_rejeitado"
+    },
+    {
+      "arquivo": "test_reliability",
+      "resultado": "ok",
+      "teste": "test_cada_afirmacao_essencial_tem_evidencia_e_fonte_existente"
+    },
+    {
+      "arquivo": "test_reliability",
+      "resultado": "ok",
+      "teste": "test_materiais_reais_passam_nas_etapas"
+    },
+    {
+      "arquivo": "test_reliability",
+      "resultado": "ok",
+      "teste": "test_correcao_gera_nova_versao_com_historico"
+    },
+    {
+      "arquivo": "test_reliability",
+      "resultado": "ok",
+      "teste": "test_roteiro_existente_nao_e_sobrescrito"
+    },
+    {
+      "arquivo": "test_reliability",
+      "resultado": "ok",
+      "teste": "test_markdown_escapa_html_e_so_links_https"
+    },
+    {
+      "arquivo": "test_reliability",
+      "resultado": "ok",
+      "teste": "test_palavras_proibidas_de_cor_ausentes"
+    },
+    {
+      "arquivo": "test_reliability",
+      "resultado": "ok",
+      "teste": "test_sem_verde_no_css_e_tokens_centralizados"
+    },
+    {
+      "arquivo": "test_security",
+      "resultado": "ok",
+      "teste": "test_a_partir_das_08h_conteudo_aparece"
+    },
+    {
+      "arquivo": "test_security",
+      "resultado": "ok",
+      "teste": "test_antes_das_08h_nenhum_conteudo_vai_para_o_site"
+    },
+    {
+      "arquivo": "test_security",
+      "resultado": "ok",
+      "teste": "test_arquivos_de_conteudo_nao_vao_para_o_site"
+    },
+    {
+      "arquivo": "test_security",
+      "resultado": "ok",
+      "teste": "test_cabecalhos_de_seguranca_gerados"
+    },
+    {
+      "arquivo": "test_security",
+      "resultado": "ok",
+      "teste": "test_gitignore_cobre_segredos"
+    },
+    {
+      "arquivo": "test_security",
+      "resultado": "ok",
+      "teste": "test_nenhum_segredo_ou_token_no_pacote"
+    },
+    {
+      "arquivo": "test_security",
+      "resultado": "ok",
+      "teste": "test_existem_workflows_esperados"
+    },
+    {
+      "arquivo": "test_security",
+      "resultado": "ok",
+      "teste": "test_horarios_sao_utc_e_publicacao_tem_varios_slots"
+    },
+    {
+      "arquivo": "test_security",
+      "resultado": "ok",
+      "teste": "test_permissoes_minimas_declaradas"
+    },
+    {
+      "arquivo": "test_security",
+      "resultado": "ok",
+      "teste": "test_prompt_do_lote_protege_contra_injecao_e_custo"
+    },
+    {
+      "arquivo": "test_security",
+      "resultado": "ok",
+      "teste": "test_segredos_so_via_secrets_e_nunca_impressos"
+    },
+    {
+      "arquivo": "test_security",
+      "resultado": "ok",
+      "teste": "test_sem_pull_request_target_e_sem_injecao_de_script"
+    }
+  ],
+  "categorias": [
+    {
+      "nota": "Regras de dados, validação, confiabilidade e portão de gravação.",
+      "resultado": "30/30",
+      "tipo": "unitario"
+    },
+    {
+      "nota": "Pipeline, fila, recuperação, descoberta de fontes (servidor local), segurança e portão de horário com relógio simulado.",
+      "resultado": "80/80",
+      "tipo": "simulacao"
+    },
+    {
+      "nota": "Chrome real: botões, teleprompter, responsivo, contraste, ausência de verde, portal cifrado.",
+      "resultado": "95/95",
+      "tipo": "navegador"
+    },
+    {
+      "nota": "GitHub Actions, Cloudflare, tarefas agendadas, publicação das 08h e consumo da franquia só podem ser verificados após a implantação.",
+      "resultado": "não executado",
+      "tipo": "producao"
+    }
+  ],
+  "duracao_s": 21.907,
+  "executado_em": "2026-12-02T01:28:37Z",
+  "ok": 205,
+  "total": 205
+}

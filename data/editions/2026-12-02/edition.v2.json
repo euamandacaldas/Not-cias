@@ -1,0 +1,90 @@
+{
+  "alerts": [
+    "Edição de prova de conceito: o coletor RSS ainda não rodou em nuvem; os itens vieram de busca na web.",
+    "Documentos primários foram lidos por ferramenta que devolve resumo, não integralmente.",
+    "Material de IA: escrito por modelo da empresa citada; ver aviso de conflito de interesse.",
+    "Revisão humana do conteúdo pendente: avaliação do usuário."
+  ],
+  "changelog": [
+    {
+      "at": "2026-12-02T00:53:58Z",
+      "reason": "Correção factual dos três materiais com fontes primárias; resolvida a data de início de 16/12; removida a alegação não confirmada sobre a OpenAI.",
+      "version": 2
+    }
+  ],
+  "consumo": {
+    "nota": "Sem medição nesta sessão; ver relatório de testes.",
+    "tipo": "nao_medido"
+  },
+  "counts": {
+    "acontecimentos": 6,
+    "aptos_gravacao": 3,
+    "bloqueados": 0,
+    "coletados": 14,
+    "com_material": 3,
+    "duplicatas": 2,
+    "na_fila": 4,
+    "pendentes": 1,
+    "unicos": 12
+  },
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T00:53:58Z",
+  "items": [
+    {
+      "category": "ia",
+      "gravacao": "apto",
+      "id": "16cdbdbe845ab6eb",
+      "leitura_min": 6,
+      "material_state": "completo",
+      "queue_state": "concluido",
+      "rank": 1,
+      "roteiro_min": 4.5,
+      "score": 81.8,
+      "title": "AI Brief - December 1, 2026",
+      "verificacao": "confirmada_2_ou_mais_fontes"
+    },
+    {
+      "category": "eco",
+      "gravacao": "apto",
+      "id": "7b687595cec21a34",
+      "leitura_min": 5,
+      "material_state": "completo",
+      "queue_state": "concluido",
+      "rank": 2,
+      "roteiro_min": 3.7,
+      "score": 74.0,
+      "title": "Ata da 282ª reunião do Copom (3 e 4 de novembro de 2026)",
+      "verificacao": "confirmada_2_ou_mais_fontes"
+    },
+    {
+      "category": "trab",
+      "gravacao": "apto",
+      "id": "cf62259d2b70f8d1",
+      "leitura_min": 7,
+      "material_state": "completo",
+      "queue_state": "concluido",
+      "rank": 3,
+      "roteiro_min": 4.5,
+      "score": 74.0,
+      "title": "Saiba quando começa a valer o fim da escala 6x1",
+      "verificacao": "confirmada_2_ou_mais_fontes"
+    },
+    {
+      "category": "eco",
+      "gravacao": "sem_material",
+      "id": "825112161de6fecd",
+      "leitura_min": null,
+      "material_state": "pendente",
+      "queue_state": "pendente",
+      "rank": 4,
+      "roteiro_min": null,
+      "score": 51.5,
+      "title": "Copom: a próxima reunião, a última decisão e o calendário",
+      "verificacao": null
+    }
+  ],
+  "publish_at": "2026-12-02T11:00:00Z",
+  "status": "previa_poc",
+  "summary": "Edição prévia da POC com três acontecimentos reais, revisados contra fontes oficiais: o adiamento do próximo modelo da Anthropic, a manutenção da Selic em 13,75% e a Emenda Constitucional 141, que acaba com a escala 6x1 em etapas a partir de 16/12. O Banco Central cita o fim da 6x1 entre os choques de oferta e decide a Selic de novo em 9/12.",
+  "version": 2
+}

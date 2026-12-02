@@ -1,0 +1,14 @@
+{
+ "franquia_minutos_mes": 2000,
+ "margem_alvo": 0.8,
+ "minutos_por_execucao": {
+  "collect": 2,
+  "publish": 13,
+  "publish-check": 1,
+  "integrate-claude-branches": 1,
+  "close-edition": 2,
+  "fetch-evidence": 1,
+  "discover-sources": 2
+ },
+ "nota": "Estimativa conservadora (cada job arredonda para cima ao minuto). Confira o consumo real em Settings > Billing > Usage do GitHub e ajuste. publish tem 1 execução cheia/dia; os slots redundantes só rodam o job 'check'."
+}

@@ -1,0 +1,132 @@
+{
+  "rh": {
+    "name": "Gestão de Pessoas e RH",
+    "keywords": [
+      "rh",
+      "recursos humanos",
+      "liderança",
+      "cultura organizacional",
+      "people analytics",
+      "remuneração",
+      "benefícios",
+      "futuro do trabalho"
+    ],
+    "priority": 5
+  },
+  "ia": {
+    "name": "Inteligência Artificial",
+    "keywords": [
+      "inteligência artificial",
+      "ia",
+      "ai",
+      "claude",
+      "chatgpt",
+      "gemini",
+      "modelo",
+      "anthropic",
+      "openai",
+      "agentes",
+      "ai act"
+    ],
+    "priority": 5
+  },
+  "tec": {
+    "name": "Tecnologia e Inovação",
+    "keywords": [
+      "startup",
+      "software",
+      "aplicativo",
+      "segurança digital",
+      "transformação digital",
+      "inovação"
+    ],
+    "priority": 5
+  },
+  "eco": {
+    "name": "Economia e Negócios",
+    "keywords": [
+      "selic",
+      "copom",
+      "inflação",
+      "ipca",
+      "juros",
+      "pib",
+      "emprego",
+      "banco central",
+      "economia"
+    ],
+    "priority": 5
+  },
+  "psi": {
+    "name": "Psicologia e Comportamento",
+    "keywords": [
+      "psicologia",
+      "saúde mental",
+      "comportamento",
+      "neurociência"
+    ],
+    "priority": 5
+  },
+  "civil": {
+    "name": "Construção Civil",
+    "keywords": [
+      "construção civil",
+      "imobiliário",
+      "incorporadora",
+      "habitação",
+      "condomínio"
+    ],
+    "priority": 5
+  },
+  "saude": {
+    "name": "Saúde e Ciência",
+    "keywords": [
+      "saúde",
+      "medicina",
+      "estudo clínico",
+      "ciência",
+      "longevidade",
+      "nutrição"
+    ],
+    "priority": 5
+  },
+  "trab": {
+    "name": "Legislação Trabalhista",
+    "keywords": [
+      "clt",
+      "escala 6x1",
+      "jornada",
+      "esocial",
+      "norma regulamentadora",
+      "trabalhista",
+      "pec",
+      "emenda constitucional",
+      "tst"
+    ],
+    "priority": 5
+  },
+  "geo": {
+    "name": "Geopolítica",
+    "keywords": [
+      "guerra",
+      "diplomacia",
+      "onu",
+      "comércio exterior",
+      "eleições",
+      "conflito"
+    ],
+    "priority": 5
+  },
+  "cult": {
+    "name": "Entretenimento e Cultura",
+    "keywords": [
+      "cinema",
+      "série",
+      "streaming",
+      "música",
+      "premiação",
+      "literatura"
+    ],
+    "priority": 5
+  }
+}

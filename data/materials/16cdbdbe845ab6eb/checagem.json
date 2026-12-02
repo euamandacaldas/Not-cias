@@ -1,0 +1,379 @@
+{
+  "claims": [
+    {
+      "claim": "A Anthropic adiou em pelo menos seis semanas o pré-treinamento do próximo modelo, de novembro para janeiro.",
+      "essential": true,
+      "evidence": [
+        {
+          "how": "Seção 'Voluntary Actions', item Pacing the Frontier (leitura por resumo de ferramenta).",
+          "source_id": "es",
+          "support": "apoia"
+        },
+        {
+          "how": "Yahoo Finance cita a frase do ensaio sobre o adiamento de ao menos seis semanas.",
+          "source_id": "yh",
+          "support": "apoia"
+        },
+        {
+          "how": "AP: 'at least six weeks'.",
+          "source_id": "us",
+          "support": "apoia"
+        },
+        {
+          "how": "TechCrunch (trecho): seis semanas.",
+          "source_id": "tc",
+          "support": "apoia"
+        }
+      ],
+      "id": "a1",
+      "label": "fato",
+      "status": "confirmada_primaria"
+    },
+    {
+      "claim": "A empresa diz que estenderá o atraso se não estiver satisfeita com o progresso em segurança até janeiro.",
+      "essential": true,
+      "evidence": [
+        {
+          "how": "Mesmo item do ensaio.",
+          "source_id": "es",
+          "support": "apoia"
+        },
+        {
+          "how": "Yahoo Finance: o atraso pode ser estendido se o progresso for insuficiente em janeiro.",
+          "source_id": "yh",
+          "support": "apoia"
+        }
+      ],
+      "id": "a2",
+      "label": "fato",
+      "status": "confirmada_primaria"
+    },
+    {
+      "claim": "O ensaio afirma que o atraso não se deveu a incidentes de segurança, mas a um padrão mais alto de segurança.",
+      "essential": true,
+      "evidence": [
+        {
+          "how": "Ensaio: o atraso não foi motivado por incidentes de segurança.",
+          "source_id": "es",
+          "support": "apoia"
+        },
+        {
+          "how": "AP: decisão 'not due to a specific security incident'.",
+          "source_id": "st",
+          "support": "apoia"
+        }
+      ],
+      "id": "a3",
+      "label": "fato",
+      "status": "confirmada_primaria"
+    },
+    {
+      "claim": "O objetivo declarado do atraso é melhorar a segurança que protege os pesos do modelo e a qualidade do alinhamento.",
+      "essential": true,
+      "evidence": [
+        {
+          "how": "Ensaio, mesmo item.",
+          "source_id": "es",
+          "support": "apoia"
+        },
+        {
+          "how": "Yahoo Finance: segurança dos pesos e alinhamento.",
+          "source_id": "yh",
+          "support": "apoia"
+        }
+      ],
+      "id": "a4",
+      "label": "fato",
+      "status": "confirmada_primaria"
+    },
+    {
+      "claim": "Amodei propõe cinco princípios para uma legislação de IA: avaliação de riscos, testes e auditorias, avaliadores internos com acesso semelhante ao de funcionários, limite de velocidade contra o autoaperfeiçoamento recursivo total e ritmo da fronteira.",
+      "essential": true,
+      "evidence": [
+        {
+          "how": "Seção 'Proposed Principles for AI Legislation'.",
+          "source_id": "es",
+          "support": "apoia"
+        },
+        {
+          "how": "Yahoo Finance lista as cinco propostas.",
+          "source_id": "yh",
+          "support": "apoia"
+        },
+        {
+          "how": "KOMO: cinco princípios.",
+          "source_id": "ko",
+          "support": "apoia"
+        }
+      ],
+      "id": "a5",
+      "label": "fato",
+      "status": "confirmada_primaria"
+    },
+    {
+      "claim": "Como parte do limite de velocidade, o ensaio propõe uma espera inicial de 60 a 90 dias antes de usar um modelo de fronteira mais capaz para aprimorar modelos futuros.",
+      "essential": true,
+      "evidence": [
+        {
+          "how": "Princípio 4 do ensaio: 'perhaps 60 to 90 days initially' (resumo).",
+          "source_id": "es",
+          "support": "apoia"
+        },
+        {
+          "how": "KOMO: espera de 60 a 90 dias.",
+          "source_id": "ko",
+          "support": "apoia"
+        }
+      ],
+      "id": "a6",
+      "label": "fato",
+      "status": "confirmada_primaria"
+    },
+    {
+      "claim": "A Anthropic diz que testará, por conta própria, uma espera de 14 dias depois de treinar um modelo que avance a fronteira.",
+      "essential": false,
+      "evidence": [
+        {
+          "how": "Seção 'Voluntary Actions', item 4.",
+          "source_id": "es",
+          "support": "apoia"
+        }
+      ],
+      "id": "a7",
+      "label": "fato",
+      "status": "confirmada_primaria"
+    },
+    {
+      "claim": "A Anthropic diz estar movendo mais de 100 funcionários técnicos para trabalho em alinhamento, segurança, monitoramento e salvaguardas.",
+      "essential": false,
+      "evidence": [
+        {
+          "how": "Seção 'Voluntary Actions', item 5.",
+          "source_id": "es",
+          "support": "apoia"
+        }
+      ],
+      "id": "a8",
+      "label": "fato",
+      "status": "confirmada_primaria"
+    },
+    {
+      "claim": "O ensaio diz que a empresa não pausou a P&D interna de menor escala, o que recuperará parte (não todo) do atraso.",
+      "essential": false,
+      "evidence": [
+        {
+          "how": "Nota de rodapé 8.",
+          "source_id": "es",
+          "support": "apoia"
+        },
+        {
+          "how": "TechCrunch cita a mesma nota de rodapé.",
+          "source_id": "tc",
+          "support": "apoia"
+        }
+      ],
+      "id": "a9",
+      "label": "fato",
+      "status": "confirmada_primaria"
+    },
+    {
+      "claim": "O ensaio foi divulgado na segunda-feira, 30 de novembro de 2026.",
+      "essential": true,
+      "evidence": [
+        {
+          "how": "Yahoo Finance: publicado em 30/11/2026, segunda-feira.",
+          "source_id": "yh",
+          "support": "apoia"
+        },
+        {
+          "how": "AP: 'Monday'.",
+          "source_id": "us",
+          "support": "apoia"
+        },
+        {
+          "how": "URL do TechCrunch datada de 2026/11/30.",
+          "source_id": "tc",
+          "support": "apoia"
+        },
+        {
+          "how": "A página do ensaio mostra apenas 'novembro de 2026'.",
+          "source_id": "es",
+          "support": "contexto"
+        }
+      ],
+      "id": "a10",
+      "label": "fato",
+      "status": "corroborada"
+    },
+    {
+      "claim": "A Anthropic negocia ações na Nasdaq desde 19 de novembro de 2026.",
+      "essential": false,
+      "evidence": [
+        {
+          "how": "Yahoo Finance: começou a negociar em 19 de novembro.",
+          "source_id": "yh",
+          "support": "apoia"
+        },
+        {
+          "how": "CNBC: empresa começou a negociar na Nasdaq após IPO.",
+          "source_id": "cn",
+          "support": "apoia"
+        },
+        {
+          "how": "AP, legenda de foto: IPO em 19/11/2026.",
+          "source_id": "us",
+          "support": "apoia"
+        }
+      ],
+      "id": "a11",
+      "label": "fato",
+      "status": "corroborada"
+    },
+    {
+      "claim": "Críticos citados pelo TechCrunch dizem que o lobby da empresa e uma minuta de projeto vazada contam uma história diferente da do ensaio.",
+      "essential": false,
+      "evidence": [
+        {
+          "how": "Trecho de abertura da reportagem do TechCrunch.",
+          "source_id": "tc",
+          "support": "apoia"
+        }
+      ],
+      "id": "a12",
+      "label": "opiniao",
+      "status": "nao_aplicavel"
+    },
+    {
+      "claim": "No ensaio, a OpenAI é citada por ações próprias (avaliações internas de risco e uma medida de capacidade baseada em perplexidade), e não por uma proposta de política.",
+      "essential": false,
+      "evidence": [
+        {
+          "how": "Nota 6 e seção 'Voluntary Actions', conforme resumo de ferramenta.",
+          "source_id": "es",
+          "support": "apoia"
+        }
+      ],
+      "id": "a13",
+      "label": "fato",
+      "status": "confirmada_primaria"
+    },
+    {
+      "claim": "O ensaio diz que a empresa constrói clusters de computação restritos, substitui dependências de terceiros e corrige milhares de problemas internos de segurança.",
+      "essential": false,
+      "evidence": [
+        {
+          "how": "Seção 'Voluntary Actions', item 5 (resumo).",
+          "source_id": "es",
+          "support": "apoia"
+        },
+        {
+          "how": "Yahoo Finance: clusters restritos e substituição de software de terceiros.",
+          "source_id": "yh",
+          "support": "apoia"
+        }
+      ],
+      "id": "a14",
+      "label": "fato",
+      "status": "confirmada_primaria"
+    }
+  ],
+  "history": [
+    {
+      "at": "2026-12-02T00:53:30Z",
+      "event": "correção factual com fonte primária",
+      "roteiro": "v2"
+    },
+    {
+      "at": "2026-12-02T00:53:30Z",
+      "etapas": {
+        "editorial": true,
+        "estrutural": true,
+        "factual": true,
+        "fontes": true
+      },
+      "event": "revalidação após correção factual com fonte primária",
+      "gravacao": "bloqueado",
+      "roteiro": "v2"
+    },
+    {
+      "at": "2026-12-02T00:54:03Z",
+      "etapas": {
+        "editorial": true,
+        "estrutural": true,
+        "factual": true,
+        "fontes": true
+      },
+      "event": "ajuste da estimativa de duração",
+      "gravacao": "apto",
+      "roteiro": "v2"
+    }
+  ],
+  "id": "16cdbdbe845ab6eb",
+  "schema_version": 2,
+  "sources": [
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "resumo_ferramenta",
+      "id": "es",
+      "origem": "anthropic",
+      "tipo": "primaria",
+      "title": "Dario Amodei, We Must Pace the Frontier, Part 2 (ensaio, novembro de 2026)",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    },
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "resumo_ferramenta",
+      "id": "yh",
+      "origem": "yahoo",
+      "tipo": "secundaria",
+      "title": "Yahoo Finance, Anthropic delays training of its latest model for 6 weeks (30/11/2026)",
+      "url": "https://finance.yahoo.com/technology/article/anthropic-delays-training-of-its-latest-model-for-6-weeks-as-part-of-safety-push-160751461.html"
+    },
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "so_snippet",
+      "id": "tc",
+      "origem": "techcrunch",
+      "tipo": "secundaria",
+      "title": "TechCrunch, Anthropic delays its next AI model as Amodei calls for laws (30/11/2026)",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+    },
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "so_snippet",
+      "id": "cn",
+      "origem": "cnbc",
+      "tipo": "secundaria",
+      "title": "CNBC, Anthropic delays pretraining of next AI model until January (30/11/2026)",
+      "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+    },
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "so_snippet",
+      "id": "us",
+      "origem": "ap",
+      "tipo": "secundaria",
+      "title": "AP via U.S. News, Anthropic delays the training of its latest AI model (30/11/2026)",
+      "url": "https://www.usnews.com/news/business/articles/2026-11-30/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns"
+    },
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "so_snippet",
+      "id": "st",
+      "origem": "ap",
+      "tipo": "secundaria",
+      "title": "AP via Seattle Times, Anthropic delays the training of its latest AI model",
+      "url": "https://www.seattletimes.com/business/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/"
+    },
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "so_snippet",
+      "id": "ko",
+      "origem": "komo",
+      "tipo": "secundaria",
+      "title": "KOMO News, Anthropic CEO calls for limits on AI development",
+      "url": "https://komonews.com/news/connect-to-congress/anthropic-ceo-calls-for-limits-on-ai-development-as-congress-weighs-new-regulations"
+    }
+  ],
+  "validated_roteiro": "v2"
+}

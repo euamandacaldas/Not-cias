@@ -1,0 +1,300 @@
+{
+  "claims": [
+    {
+      "claim": "O Copom manteve a taxa Selic em 13,75% ao ano.",
+      "essential": true,
+      "evidence": [
+        {
+          "how": "Parágrafo 17: o Copom manteve a Selic em 13,75% a.a. (leitura por resumo de ferramenta; trecho literal da ata também aparece em busca).",
+          "source_id": "ata",
+          "support": "apoia"
+        },
+        {
+          "how": "Comunicado oficial: 'Copom decided to maintain the Selic rate at 13.75% p.a'.",
+          "source_id": "st",
+          "support": "apoia"
+        },
+        {
+          "how": "Nomad.",
+          "source_id": "nomad",
+          "support": "apoia"
+        },
+        {
+          "how": "Atlas Público.",
+          "source_id": "atlas",
+          "support": "apoia"
+        }
+      ],
+      "id": "b1",
+      "label": "fato",
+      "status": "confirmada_primaria"
+    },
+    {
+      "claim": "A decisão foi tomada na 282ª reunião, em 3 e 4 de novembro de 2026, e divulgada em 4/11/2026.",
+      "essential": true,
+      "evidence": [
+        {
+          "how": "Capa da ata: 282ª reunião, 3 e 4 de novembro de 2026.",
+          "source_id": "ata",
+          "support": "apoia"
+        },
+        {
+          "how": "Comunicado com data de publicação 11/04/2026 (formato mês/dia).",
+          "source_id": "st",
+          "support": "apoia"
+        },
+        {
+          "how": "Atlas: decisão em 4 de novembro, reunião 282.",
+          "source_id": "atlas",
+          "support": "apoia"
+        }
+      ],
+      "id": "b2",
+      "label": "fato",
+      "status": "confirmada_primaria"
+    },
+    {
+      "claim": "A decisão foi unânime: os sete membros votaram pela manutenção (Galípolo, Aquino Santos, Vivan, Moreira Correa, Schneider David, Picchetti e Teixeira).",
+      "essential": true,
+      "evidence": [
+        {
+          "how": "Parágrafo 19 lista os sete votos a favor; o texto não usa a palavra 'unanimidade'.",
+          "source_id": "ata",
+          "support": "apoia"
+        },
+        {
+          "how": "Nomad: 'decisão unânime'.",
+          "source_id": "nomad",
+          "support": "apoia"
+        },
+        {
+          "how": "Atlas: por unanimidade.",
+          "source_id": "atlas",
+          "support": "apoia"
+        }
+      ],
+      "id": "b3",
+      "label": "fato",
+      "status": "confirmada_primaria"
+    },
+    {
+      "claim": "A ata lista quatro choques de oferta: petróleo (conflitos no Oriente Médio), El Niño, o fim da escala 6x1 e a depreciação cambial; sobre a 6x1, cita o efeito nos custos do trabalho.",
+      "essential": true,
+      "evidence": [
+        {
+          "how": "Parágrafo 10, itens de (i) a (iv), conforme leitura por resumo de ferramenta.",
+          "source_id": "ata",
+          "support": "apoia"
+        }
+      ],
+      "id": "b4",
+      "label": "fato",
+      "status": "confirmada_primaria"
+    },
+    {
+      "claim": "A próxima reunião do Copom será em 8 e 9 de dezembro de 2026, com a decisão no segundo dia.",
+      "essential": true,
+      "evidence": [
+        {
+          "how": "Calendário oficial do BC: reunião em 8/12 (dia 1) e 9/12 (dia 2).",
+          "source_id": "cal",
+          "support": "apoia"
+        },
+        {
+          "how": "Monitor Mercantil lista 8 e 9 de dezembro.",
+          "source_id": "mm",
+          "support": "apoia"
+        },
+        {
+          "how": "Rankia: reunião de 8 e 9 de dezembro.",
+          "source_id": "rk",
+          "support": "apoia"
+        }
+      ],
+      "id": "b5",
+      "label": "fato",
+      "status": "corroborada"
+    },
+    {
+      "claim": "A projeção de inflação do Copom para o segundo trimestre de 2028, atual horizonte relevante, subiu para 3,5% no cenário de referência.",
+      "essential": false,
+      "evidence": [
+        {
+          "how": "Parágrafo 3 e trecho literal da ata.",
+          "source_id": "ata",
+          "support": "apoia"
+        },
+        {
+          "how": "Comunicado em inglês: 3.5% para o 2T/2028.",
+          "source_id": "st",
+          "support": "apoia"
+        }
+      ],
+      "id": "b6",
+      "label": "fato",
+      "status": "confirmada_primaria"
+    },
+    {
+      "claim": "As expectativas do Focus para a inflação de 2026 e 2027 estão em 5,2% e 4,8%, distanciando-se da meta.",
+      "essential": false,
+      "evidence": [
+        {
+          "how": "Trecho literal da ata: 'situando-se em 5,2% e 4,8%, respectivamente'.",
+          "source_id": "ata",
+          "support": "apoia"
+        }
+      ],
+      "id": "b7",
+      "label": "fato",
+      "status": "confirmada_primaria"
+    },
+    {
+      "claim": "O Copom diz que não reagirá aos efeitos primários dos choques de oferta, mas acompanhará de perto os efeitos de segunda ordem e responderá com firmeza se eles surgirem.",
+      "essential": false,
+      "evidence": [
+        {
+          "how": "Parágrafo 16, conforme leitura por resumo de ferramenta.",
+          "source_id": "ata",
+          "support": "apoia"
+        }
+      ],
+      "id": "b8",
+      "label": "fato",
+      "status": "confirmada_primaria"
+    },
+    {
+      "claim": "A manutenção interrompeu uma sequência de cortes de 0,25 ponto percentual na Selic em 2026.",
+      "essential": false,
+      "evidence": [
+        {
+          "how": "Títulos de comunicados do BC: reduções para 14,75%, 14,50%, 14,25% e 14,00%.",
+          "source_id": "quo",
+          "support": "apoia"
+        },
+        {
+          "how": "Rankia: Selic de 13,75% 'após cinco cortes de 0,25 ponto em 2026'.",
+          "source_id": "rk",
+          "support": "apoia"
+        },
+        {
+          "how": "Nomad: decisão interrompeu a sequência de cortes.",
+          "source_id": "nomad",
+          "support": "apoia"
+        }
+      ],
+      "id": "b9",
+      "label": "fato",
+      "status": "corroborada"
+    },
+    {
+      "claim": "Citar o fim da 6x1 como choque de oferta descreve efeito sobre custos; não equivale a uma avaliação do Banco Central de que a medida seja inadequada.",
+      "essential": false,
+      "evidence": [
+        {
+          "how": "O texto lista a 6x1 entre os choques, sem juízo de valor sobre a medida.",
+          "source_id": "ata",
+          "support": "contexto"
+        }
+      ],
+      "id": "b10",
+      "label": "interpretacao",
+      "status": "nao_aplicavel"
+    }
+  ],
+  "history": [
+    {
+      "at": "2026-12-02T00:52:23Z",
+      "event": "correção factual com fontes oficiais",
+      "roteiro": "v2"
+    },
+    {
+      "at": "2026-12-02T00:52:23Z",
+      "etapas": {
+        "editorial": true,
+        "estrutural": true,
+        "factual": true,
+        "fontes": true
+      },
+      "event": "revalidação após correção factual com fontes oficiais",
+      "gravacao": "bloqueado",
+      "roteiro": "v2"
+    }
+  ],
+  "id": "7b687595cec21a34",
+  "schema_version": 2,
+  "sources": [
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "resumo_ferramenta",
+      "id": "ata",
+      "origem": "bcb",
+      "tipo": "primaria",
+      "title": "Banco Central, Ata da 282ª reunião do Copom (3 e 4/11/2026)",
+      "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom282-not20261104282.pdf"
+    },
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "so_snippet",
+      "id": "st",
+      "origem": "bcb",
+      "tipo": "primaria",
+      "title": "Banco Central, Comunicados do Copom (282ª reunião)",
+      "url": "https://www.bcb.gov.br/en/monetarypolicy/copomstatements"
+    },
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "so_snippet",
+      "id": "cal",
+      "origem": "bcb",
+      "tipo": "primaria",
+      "title": "Banco Central, Calendário do BCB: reuniões do Copom",
+      "url": "https://www.bcb.gov.br/en/about/bcb-calendar?agenda=Reuni%C3%B5es+do+Copom%2CRelat%C3%B3rio+de+Pol%C3%ADtica+Monet%C3%A1ria%2CAtas+e+Comunicados+do+Copom&tituloAgenda=Copom+meetings+Calendar"
+    },
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "so_snippet",
+      "id": "quo",
+      "origem": "bcb",
+      "tipo": "primaria",
+      "title": "Banco Central, Notas e boletins 2026 (decisões do Copom)",
+      "url": "https://www.bcb.gov.br/en/financialstability/quotations?ano=2026"
+    },
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "so_snippet",
+      "id": "nomad",
+      "origem": "nomad",
+      "tipo": "secundaria",
+      "title": "Nomad, Análise do Copom de novembro de 2026",
+      "url": "https://www.nomadglobal.com/portal/analises/analise-do-copom-novembro-de-2026"
+    },
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "so_snippet",
+      "id": "atlas",
+      "origem": "atlas",
+      "tipo": "secundaria",
+      "title": "Atlas Público, Copom mantém Selic em 13,75% por unanimidade",
+      "url": "https://atlaspublico.com.br/bcb/noticias/copom-mantem-selic-em-13-75pct-ao-ano-por-unanimidade-e-ve-99107"
+    },
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "so_snippet",
+      "id": "mm",
+      "origem": "monitor-mercantil",
+      "tipo": "secundaria",
+      "title": "Monitor Mercantil, Próxima reunião do Copom e do FOMC",
+      "url": "https://monitormercantil.com.br/proxima-reuniao-copom-fomc-2025-2026/"
+    },
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "so_snippet",
+      "id": "rk",
+      "origem": "rankia",
+      "tipo": "secundaria",
+      "title": "Rankia, Próxima reunião do Copom e calendário",
+      "url": "https://rankia.com.br/proxima-reuniao-copom/"
+    }
+  ],
+  "validated_roteiro": "v2"
+}

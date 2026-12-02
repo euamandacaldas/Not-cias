@@ -1,0 +1,24 @@
+name: fetch-evidence
+# Leitura DIRETA das fontes primárias de itens em domínio crítico (legislação, saúde, ciência). Sem IA; grava evidência + SHA-256.
+# Roda depois da integração do lote das 23h e antes do lote das 04h (que cita trechos literais dessas evidências).
+on:
+  schedule:
+    - cron: "45 3 * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: { group: radar-state, cancel-in-progress: false }
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - run: python3 scripts/fetch_evidence.py --todas
+      - name: gravar evidências
+        run: |
+          git config user.name radar-bot; git config user.email radar-bot@users.noreply.github.com
+          git add data state
+          git diff --cached --quiet || git commit -m "evidências diretas $(date -u +%FT%TZ)"
+          git pull --rebase origin main && git push

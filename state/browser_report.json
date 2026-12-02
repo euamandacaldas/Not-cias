@@ -1,0 +1,483 @@
+{
+ "executado_em": "2026-12-02T01:28:37Z",
+ "navegador": "Chrome headless (Playwright)",
+ "total": 95,
+ "ok": 95,
+ "resultados": [
+  {
+   "teste": "carrega sem erros de JavaScript",
+   "ok": true,
+   "detalhe": "[]"
+  },
+  {
+   "teste": "lang pt-BR e landmarks (header, nav, main, footer)",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "página inicial mostra 3 notícias e 1 h1",
+   "ok": true,
+   "detalhe": "3"
+  },
+  {
+   "teste": "início traz resumo executivo, estatísticas e status",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "início lista as categorias monitoradas sem item",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "sem verde na interface (início claro)",
+   "ok": true,
+   "detalhe": "[]"
+  },
+  {
+   "teste": "contraste de texto WCAG AA (início claro)",
+   "ok": true,
+   "detalhe": "[]"
+  },
+  {
+   "teste": "busca por 'Selic' retorna 1",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "busca sem resultado informa vazio",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "filtro por categoria IA retorna 1",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "filtro 'Todas' retorna 3",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "favoritar marca aria-pressed",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "aba Favoritos lista o item salvo",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "favorito persiste no armazenamento",
+   "ok": true,
+   "detalhe": "[\"16cdbdbe845ab6eb\"]"
+  },
+  {
+   "teste": "favorito sobrevive a recarregar a página",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "desfavoritar remove da lista",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "página da notícia abre com 4 abas",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "aba entenda exibe conteúdo esperado",
+   "ok": true,
+   "detalhe": "Glossário"
+  },
+  {
+   "teste": "aba explique exibe conteúdo esperado",
+   "ok": true,
+   "detalhe": "Copiar roteiro completo"
+  },
+  {
+   "teste": "aba refs exibe conteúdo esperado",
+   "ok": true,
+   "detalhe": "Conferência factual"
+  },
+  {
+   "teste": "aba informe exibe conteúdo esperado",
+   "ok": true,
+   "detalhe": "Principais fatos"
+  },
+  {
+   "teste": "navegação por setas entre abas",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "referências mostram etapas, fontes e conferência",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "links externos são https com noopener",
+   "ok": true,
+   "detalhe": "[['https://darioamodei.com/post/we-must-pace-the-frontier-part-2', 'noopener noreferrer', '_blank'], ['https://finance.yahoo.com/technology/article/anthropic-delays-training-of-its-latest-model-for-6-weeks-as-part-of-safety-push-160751461.html', 'noopener noreferrer', '_blank']]"
+  },
+  {
+   "teste": "detalhe da afirmação expande evidências",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "botão copiar coloca o roteiro inteiro na área de transferência",
+   "ok": true,
+   "detalhe": "4135"
+  },
+  {
+   "teste": "teleprompter abre em tela dedicada com diálogo acessível",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "teleprompter inicia pausado",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "sem verde na interface (teleprompter)",
+   "ok": true,
+   "detalhe": "[]"
+  },
+  {
+   "teste": "contraste no teleprompter",
+   "ok": true,
+   "detalhe": "[]"
+  },
+  {
+   "teste": "play rola o texto",
+   "ok": true,
+   "detalhe": "79"
+  },
+  {
+   "teste": "pausa interrompe a rolagem",
+   "ok": true,
+   "detalhe": "(81, 81)"
+  },
+  {
+   "teste": "botão muda para Retomar",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "retomar continua do ponto pausado",
+   "ok": true,
+   "detalhe": "(81, 133)"
+  },
+  {
+   "teste": "reiniciar volta ao topo",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "velocidade ajustável (240 rola ≥2x mais que 60 palavras/min)",
+   "ok": true,
+   "detalhe": "(16, 63)"
+  },
+  {
+   "teste": "tamanho da fonte ajustável",
+   "ok": true,
+   "detalhe": "(44, 80)"
+  },
+  {
+   "teste": "marcadores podem ser exibidos",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "tela cheia entra no modo ou informa a limitação",
+   "ok": true,
+   "detalhe": "tela cheia real"
+  },
+  {
+   "teste": "barra de espaço inicia pelo teclado",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "fechar encerra o teleprompter e devolve o foco",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "status mostra validação por etapa, contagens, fila, testes e fontes",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "histórico mostra edições e correções",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "histórico: edição arquivada lista as versões publicadas",
+   "ok": true,
+   "detalhe": "5"
+  },
+  {
+   "teste": "histórico: versão 1 abre e mostra as notícias daquela versão",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "histórico: notícia arquivada tem as 4 abas",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "histórico: material didático arquivado abre",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "histórico: roteiros guardados e versões listadas",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "histórico: referências e etapas aparecem",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "voltar à edição de hoje restaura o contexto",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "6x1: bloqueio por domínio crítico explicado",
+   "ok": true,
+   "detalhe": "Etapas de validação\nValidação estrutural esquema e campos obrigatórios\nValidação de fontes links só das fontes, nível de acesso, fonte primária\nValidação factual afirmações essenciais sustentadas\nafir"
+  },
+  {
+   "teste": "três conceitos separados (técnica, factual, humana)",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "alternar tema altera o tema",
+   "ok": true,
+   "detalhe": "dark"
+  },
+  {
+   "teste": "sem verde na interface (início escuro)",
+   "ok": true,
+   "detalhe": "[]"
+  },
+  {
+   "teste": "contraste de texto WCAG AA (tema escuro)",
+   "ok": true,
+   "detalhe": "[]"
+  },
+  {
+   "teste": "sem verde na interface (referências escuro)",
+   "ok": true,
+   "detalhe": "[]"
+  },
+  {
+   "teste": "contraste nas referências (tema escuro)",
+   "ok": true,
+   "detalhe": "[]"
+  },
+  {
+   "teste": "contraste no status (tema escuro)",
+   "ok": true,
+   "detalhe": "[]"
+  },
+  {
+   "teste": "todos os controles visíveis têm nome acessível",
+   "ok": true,
+   "detalhe": "[]"
+  },
+  {
+   "teste": "sem rolagem horizontal em celular (hoje)",
+   "ok": true,
+   "detalhe": "375"
+  },
+  {
+   "teste": "sem rolagem horizontal em celular (noticias)",
+   "ok": true,
+   "detalhe": "375"
+  },
+  {
+   "teste": "sem rolagem horizontal em celular (status)",
+   "ok": true,
+   "detalhe": "375"
+  },
+  {
+   "teste": "sem rolagem horizontal em celular (historico)",
+   "ok": true,
+   "detalhe": "375"
+  },
+  {
+   "teste": "sem rolagem horizontal em celular (notícia/entenda)",
+   "ok": true,
+   "detalhe": "375"
+  },
+  {
+   "teste": "sem rolagem horizontal em celular (notícia/refs)",
+   "ok": true,
+   "detalhe": "375"
+  },
+  {
+   "teste": "sem rolagem horizontal em celular (notícia/explique)",
+   "ok": true,
+   "detalhe": "375"
+  },
+  {
+   "teste": "alvos de toque ≥ 44 px em celular",
+   "ok": true,
+   "detalhe": "[]"
+  },
+  {
+   "teste": "sem rolagem horizontal em tablet (hoje)",
+   "ok": true,
+   "detalhe": "768"
+  },
+  {
+   "teste": "sem rolagem horizontal em tablet (noticias)",
+   "ok": true,
+   "detalhe": "768"
+  },
+  {
+   "teste": "sem rolagem horizontal em tablet (status)",
+   "ok": true,
+   "detalhe": "768"
+  },
+  {
+   "teste": "sem rolagem horizontal em tablet (historico)",
+   "ok": true,
+   "detalhe": "768"
+  },
+  {
+   "teste": "sem rolagem horizontal em tablet (notícia/entenda)",
+   "ok": true,
+   "detalhe": "768"
+  },
+  {
+   "teste": "sem rolagem horizontal em tablet (notícia/refs)",
+   "ok": true,
+   "detalhe": "768"
+  },
+  {
+   "teste": "sem rolagem horizontal em tablet (notícia/explique)",
+   "ok": true,
+   "detalhe": "768"
+  },
+  {
+   "teste": "alvos de toque ≥ 44 px em tablet",
+   "ok": true,
+   "detalhe": "[]"
+  },
+  {
+   "teste": "sem rolagem horizontal em desktop (hoje)",
+   "ok": true,
+   "detalhe": "1280"
+  },
+  {
+   "teste": "sem rolagem horizontal em desktop (noticias)",
+   "ok": true,
+   "detalhe": "1280"
+  },
+  {
+   "teste": "sem rolagem horizontal em desktop (status)",
+   "ok": true,
+   "detalhe": "1280"
+  },
+  {
+   "teste": "sem rolagem horizontal em desktop (historico)",
+   "ok": true,
+   "detalhe": "1280"
+  },
+  {
+   "teste": "sem rolagem horizontal em desktop (notícia/entenda)",
+   "ok": true,
+   "detalhe": "1280"
+  },
+  {
+   "teste": "sem rolagem horizontal em desktop (notícia/refs)",
+   "ok": true,
+   "detalhe": "1280"
+  },
+  {
+   "teste": "sem rolagem horizontal em desktop (notícia/explique)",
+   "ok": true,
+   "detalhe": "1280"
+  },
+  {
+   "teste": "alvos de toque ≥ 44 px em desktop",
+   "ok": true,
+   "detalhe": "[]"
+  },
+  {
+   "teste": "teleprompter utilizável no celular (barra de controles visível)",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "nenhum erro de JavaScript durante toda a sessão",
+   "ok": true,
+   "detalhe": "[]"
+  },
+  {
+   "teste": "cifrado: arquivo público não contém texto claro",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "cifrado: data.json não é publicado",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "cifrado: sem senha só aparece o formulário de acesso",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "cifrado: /data.json responde 404",
+   "ok": true,
+   "detalhe": "404"
+  },
+  {
+   "teste": "cifrado: senha errada é recusada",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "cifrado: senha correta abre o portal com 3 notícias",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "cifrado: histórico abre edição arquivada (arquivo .enc.json decifrado no navegador)",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "cifrado: roteiro arquivado acessível",
+   "ok": true,
+   "detalhe": ""
+  },
+  {
+   "teste": "cifrado: archive/<data>.json em claro responde 404",
+   "ok": true,
+   "detalhe": "404"
+  },
+  {
+   "teste": "casca: portal no ar sem nenhum conteúdo real",
+   "ok": true,
+   "detalhe": ""
+  }
+ ]
+}

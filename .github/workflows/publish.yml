@@ -1,0 +1,81 @@
+name: publish
+# Publicação às 08h00 BRT (11:00 UTC). O job começa ~10 min antes, prepara tudo e ESPERA até 11:00:00 UTC; o portão de horário continua valendo no build.
+# O GitHub NÃO garante pontualidade de execuções agendadas: há slots redundantes e qualquer atraso é medido e exibido no portal (página Status).
+# Segurança: o modo de publicação é decidido por scripts/deploy_guard.py. Sem proteção comprovada, só a casca (sem conteúdo) é publicada. Nunca texto claro por falha.
+on:
+  schedule:
+    - cron: "50 10 * * *"      # 07:50 BRT: prepara e aguarda 08:00
+    - cron: "7 11 * * *"       # 08:07 BRT: redundância
+    - cron: "35 11 * * *"      # 08:35 BRT: redundância
+  workflow_dispatch: {}
+permissions:
+  contents: read
+concurrency: { group: radar-publish, cancel-in-progress: false }
+jobs:
+  check:                       # barato: slots redundantes terminam aqui se a edição já foi publicada com conteúdo
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    outputs:
+      skip: ${{ steps.dup.outputs.skip }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - id: dup
+        run: python3 scripts/deploy_guard.py --duplicata
+  publish:
+    needs: check
+    if: ${{ needs.check.outputs.skip != 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write          # só para gravar state/published.json (registro da publicação)
+    env:
+      RADAR_PROTECAO_VALIDADA: ${{ vars.RADAR_PROTECAO_VALIDADA }}
+      RADAR_PROTECAO_TIPO: ${{ vars.RADAR_PROTECAO_TIPO }}
+      RADAR_URL: ${{ vars.RADAR_URL }}
+      RADAR_PASSPHRASE: ${{ secrets.RADAR_PASSPHRASE }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - run: pip install -r requirements.txt cryptography
+      - run: python3 scripts/run_tests.py --sem-navegador
+      - name: decidir o modo de publicação
+        id: guard
+        run: python3 scripts/deploy_guard.py
+      - name: aguardar 08:00 BRT (11:00 UTC), no máximo 10 min
+        run: python3 scripts/wait_until.py 11:00 --max 600
+      - name: construir site
+        run: |
+          case "${{ steps.guard.outputs.modo }}" in
+            shell) python3 scripts/build_site.py --shell ;;
+            shell-encrypted) python3 scripts/build_site.py --shell --encrypt ;;
+            encrypted) python3 scripts/build_site.py --encrypt ;;
+            plain) python3 scripts/build_site.py ;;
+            *) echo "modo inesperado"; exit 1 ;;
+          esac
+      - name: publicar no Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          test -n "$CLOUDFLARE_API_TOKEN" || { echo "secret ausente: nada publicado"; exit 1; }
+          npx --yes wrangler@3 pages deploy site --project-name radar --branch main --commit-dirty=true
+      - name: verificar a publicação (anônimo)
+        id: verify
+        if: ${{ vars.RADAR_URL != '' }}
+        run: python3 scripts/verify_deploy.py "${{ steps.guard.outputs.modo }}" "${{ vars.RADAR_URL }}"
+      - name: reverter para a casca (sem conteúdo) se a verificação falhou
+        if: ${{ failure() && steps.verify.outcome == 'failure' }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          python3 scripts/build_site.py --shell
+          npx --yes wrangler@3 pages deploy site --project-name radar --branch main --commit-dirty=true
+      - name: registrar publicação
+        run: |
+          D=$(python3 -c "import glob,os;print(sorted(os.path.basename(p) for p in glob.glob('data/editions/*'))[-1])")
+          V=$(python3 -c "import sys;sys.path.insert(0,'.');from radar import lib;print(lib.latest_version('data','$D'))")
+          python3 scripts/record_publication.py "$D" "$V" "${{ steps.guard.outputs.modo }}"
+          git config user.name radar-bot; git config user.email radar-bot@users.noreply.github.com
+          git add state/published.json; git diff --cached --quiet || { git commit -m "registro de publicação $D"; git pull --rebase origin main && git push; }

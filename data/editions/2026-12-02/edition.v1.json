@@ -1,0 +1,64 @@
+{
+  "alerts": [
+    "Edição de prova de conceito: coletor RSS ainda não executado em nuvem; itens vieram de busca na web.",
+    "Data de início da jornada de 42 h diverge entre fontes (15 ou 16/12/2026).",
+    "Notícia de IA sem fonte primária confirmada; material escrito por modelo da empresa citada."
+  ],
+  "consumo": {
+    "nota": "Sem medição nesta sessão; ver relatório de testes.",
+    "tipo": "nao_medido"
+  },
+  "counts": {
+    "acontecimentos": 6,
+    "coletados": 14,
+    "com_material": 3,
+    "duplicatas": 2,
+    "na_fila": 4,
+    "pendentes": 1,
+    "unicos": 12
+  },
+  "date": "2026-12-02",
+  "generated_at": "2026-12-01T23:55:00Z",
+  "items": [
+    {
+      "category": "ia",
+      "id": "16cdbdbe845ab6eb",
+      "material_state": "completo",
+      "queue_state": "concluido",
+      "rank": 1,
+      "score": 81.8,
+      "title": "AI Brief - December 1, 2026"
+    },
+    {
+      "category": "eco",
+      "id": "7b687595cec21a34",
+      "material_state": "completo",
+      "queue_state": "concluido",
+      "rank": 2,
+      "score": 74.0,
+      "title": "Ata da 282ª reunião do Copom (3 e 4 de novembro de 2026)"
+    },
+    {
+      "category": "trab",
+      "id": "cf62259d2b70f8d1",
+      "material_state": "completo",
+      "queue_state": "concluido",
+      "rank": 3,
+      "score": 74.0,
+      "title": "Saiba quando começa a valer o fim da escala 6x1"
+    },
+    {
+      "category": "eco",
+      "id": "825112161de6fecd",
+      "material_state": "pendente",
+      "queue_state": "pendente",
+      "rank": 4,
+      "score": 51.5,
+      "title": "Copom: a próxima reunião, a última decisão e o calendário"
+    }
+  ],
+  "publish_at": "2026-12-02T11:00:00Z",
+  "status": "previa_poc",
+  "summary": "Edição prévia da POC: três acontecimentos reais com material completo (IA, Economia, Legislação Trabalhista). O fim da escala 6x1 liga duas delas: a emenda entra em vigor em meados de dezembro e o Banco Central a cita entre os choques de oferta que monitora antes da decisão do Copom de 9/12.",
+  "version": 1
+}

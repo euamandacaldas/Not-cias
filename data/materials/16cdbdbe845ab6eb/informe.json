@@ -1,0 +1,66 @@
+{
+  "category": "ia",
+  "conflict_notice": "Este material foi escrito por um modelo de IA da Anthropic, empresa citada na notícia, e a Anthropic tem ações negociadas em bolsa desde 19/11/2026. Confira o ensaio original antes de repetir qualquer afirmação.",
+  "context": "Pré-treinamento é a fase em que um modelo de IA aprende com enormes volumes de texto. Alinhamento é o trabalho de fazer o modelo se comportar conforme a intenção humana. Pesos são os números resultantes do treinamento.",
+  "event_date": "2026-11-30",
+  "facts": [
+    "Segundo o ensaio de Amodei, o pré-treinamento do próximo modelo foi adiado em pelo menos seis semanas, de novembro para janeiro.",
+    "O atraso será estendido se a empresa não estiver satisfeita com o progresso em segurança até janeiro; segundo o ensaio, não houve incidente de segurança.",
+    "O objetivo declarado é melhorar a segurança dos pesos do modelo e a qualidade do alinhamento.",
+    "A empresa diz mover mais de 100 funcionários técnicos para segurança e alinhamento e testar uma espera de 14 dias antes de usar um novo modelo em pesquisa.",
+    "Cinco princípios legislativos: avaliação de riscos, testes e auditorias, avaliadores internos, limite de velocidade contra autoaperfeiçoamento recursivo e ritmo da fronteira; a espera proposta é de 60 a 90 dias.",
+    "Críticos citados pelo TechCrunch dizem que o lobby da empresa e uma minuta vazada contradizem o discurso."
+  ],
+  "id": "16cdbdbe845ab6eb",
+  "impacts": [
+    "Não há informação, nas fontes lidas, sobre mudanças nos modelos já disponíveis.",
+    "O debate sobre regras de ritmo para a IA ganha novo fôlego entre governos e concorrentes.",
+    "A decisão de janeiro mostrará se o atraso será prorrogado."
+  ],
+  "published_date": "2026-11-30",
+  "relevance": "É um dos principais laboratórios de IA propondo, publicamente, regras e uma pausa voluntária. Isso influencia o debate regulatório e a concorrência.",
+  "sources": [
+    {
+      "reading": "resumo_ferramenta",
+      "title": "Dario Amodei, We Must Pace the Frontier, Part 2 (ensaio, novembro de 2026)",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    },
+    {
+      "reading": "resumo_ferramenta",
+      "title": "Yahoo Finance, Anthropic delays training of its latest model for 6 weeks (30/11/2026)",
+      "url": "https://finance.yahoo.com/technology/article/anthropic-delays-training-of-its-latest-model-for-6-weeks-as-part-of-safety-push-160751461.html"
+    },
+    {
+      "reading": "so_snippet",
+      "title": "TechCrunch, Anthropic delays its next AI model as Amodei calls for laws (30/11/2026)",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+    },
+    {
+      "reading": "so_snippet",
+      "title": "CNBC, Anthropic delays pretraining of next AI model until January (30/11/2026)",
+      "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+    },
+    {
+      "reading": "so_snippet",
+      "title": "AP via U.S. News, Anthropic delays the training of its latest AI model (30/11/2026)",
+      "url": "https://www.usnews.com/news/business/articles/2026-11-30/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns"
+    },
+    {
+      "reading": "so_snippet",
+      "title": "AP via Seattle Times, Anthropic delays the training of its latest AI model",
+      "url": "https://www.seattletimes.com/business/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/"
+    },
+    {
+      "reading": "so_snippet",
+      "title": "KOMO News, Anthropic CEO calls for limits on AI development",
+      "url": "https://komonews.com/news/connect-to-congress/anthropic-ceo-calls-for-limits-on-ai-development-as-congress-weighs-new-regulations"
+    }
+  ],
+  "summary": "Em ensaio publicado em 30 de novembro de 2026, o CEO da Anthropic, Dario Amodei, disse que a empresa adiou em pelo menos seis semanas o pré-treinamento do próximo modelo, de novembro para janeiro, para reforçar a segurança dos pesos e a qualidade do alinhamento. O texto também propõe cinco princípios para uma lei de IA.",
+  "title": "Anthropic adia o treinamento do próximo modelo e Amodei propõe regras para a IA",
+  "upcoming_event": "2027-01-01",
+  "verification": {
+    "note": "Ensaio original lido por ferramenta que devolve resumo; demais fontes parciais.",
+    "status": "confirmada_2_ou_mais_fontes"
+  }
+}

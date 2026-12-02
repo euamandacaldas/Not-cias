@@ -1,0 +1,537 @@
+{
+  "claims": [
+    {
+      "claim": "A Emenda Constitucional 141 existe: foi promulgada em 16/10/2026 e publicada na edição extra do Diário Oficial da União de 16/10/2026.",
+      "essential": true,
+      "evidence": [
+        {
+          "how": "Texto no Planalto traz 'Emenda Constitucional nº 141, de 16 de outubro de 2026' e publicação no DOU de 16.10.2026 (leitura por resumo de ferramenta; título também aparece literal em trecho de busca).",
+          "source_id": "ec",
+          "support": "apoia"
+        },
+        {
+          "how": "Trecho: 'DOU 16/10/2026 – Edição Extra-A'.",
+          "source_id": "lex",
+          "support": "apoia"
+        },
+        {
+          "how": "Trecho: D.O.U. de 16/10/2026, Edição 196-A, Seção 1, Extra A.",
+          "source_id": "irib",
+          "support": "apoia"
+        },
+        {
+          "how": "Base de legislação do Senado lista a EC 141 e sua ementa.",
+          "source_id": "leg",
+          "support": "apoia"
+        }
+      ],
+      "id": "t1",
+      "label": "fato",
+      "status": "pendente_acesso_direto"
+    },
+    {
+      "claim": "A emenda altera o art. 7º da Constituição para reduzir a duração máxima semanal do trabalho e prever 2 dias de repouso semanal remunerado, sem redução salarial.",
+      "essential": true,
+      "evidence": [
+        {
+          "how": "Ementa e art. 1º, conforme resumo do texto oficial.",
+          "source_id": "ec",
+          "support": "apoia"
+        },
+        {
+          "how": "Ementa idêntica no trecho da base do Senado.",
+          "source_id": "leg",
+          "support": "apoia"
+        }
+      ],
+      "id": "t2",
+      "label": "fato",
+      "status": "pendente_acesso_direto"
+    },
+    {
+      "claim": "O novo texto permanente fixa a jornada normal em no máximo 8 horas diárias e 40 horas semanais (art. 7º, XIII), mantidas a compensação e a redução por acordo coletivo.",
+      "essential": true,
+      "evidence": [
+        {
+          "how": "Art. 1º, inciso XIII, conforme resumo do texto oficial.",
+          "source_id": "ec",
+          "support": "apoia"
+        }
+      ],
+      "id": "t3",
+      "label": "fato",
+      "status": "pendente_acesso_direto"
+    },
+    {
+      "claim": "O repouso semanal remunerado passa a ser de 2 dias, um deles preferencialmente aos domingos (art. 7º, XV).",
+      "essential": true,
+      "evidence": [
+        {
+          "how": "Art. 1º, inciso XV, conforme resumo do texto oficial.",
+          "source_id": "ec",
+          "support": "apoia"
+        },
+        {
+          "how": "Agência Senado descreve dois dias de descanso semanal.",
+          "source_id": "sen",
+          "support": "apoia"
+        }
+      ],
+      "id": "t4",
+      "label": "fato",
+      "status": "pendente_acesso_direto"
+    },
+    {
+      "claim": "Dois meses após a publicação, a jornada normal não pode passar de 42 horas semanais; um ano depois desse prazo, de 40 horas (art. 6º).",
+      "essential": true,
+      "evidence": [
+        {
+          "how": "Art. 6º, incisos I e II.",
+          "source_id": "ec",
+          "support": "apoia"
+        },
+        {
+          "how": "Planalto: duas etapas, 42 h em dois meses e 40 h em 14 meses.",
+          "source_id": "pn",
+          "support": "apoia"
+        },
+        {
+          "how": "Trecho do DOU: 'I - 2 (dois) meses após a publicação... 42 (quarenta e duas) horas semanais'.",
+          "source_id": "lex",
+          "support": "apoia"
+        }
+      ],
+      "id": "t5",
+      "label": "fato",
+      "status": "pendente_acesso_direto"
+    },
+    {
+      "claim": "A primeira etapa (42 horas e dois dias de descanso) começa em 16/12/2026.",
+      "essential": true,
+      "evidence": [
+        {
+          "how": "Dois meses contados de 16/10/2026 (data de publicação) resultam em 16/12/2026; a data é cálculo do prazo, não vem escrita no texto.",
+          "source_id": "ec",
+          "support": "apoia"
+        },
+        {
+          "how": "Canal Rural, ao noticiar o decreto: primeira etapa em 16 de dezembro.",
+          "source_id": "cr",
+          "support": "apoia"
+        },
+        {
+          "how": "Midiamax: primeira etapa em 16 de dezembro.",
+          "source_id": "mm",
+          "support": "apoia"
+        },
+        {
+          "how": "Agência Senado informa 16/12/2026.",
+          "source_id": "sen",
+          "support": "apoia"
+        },
+        {
+          "how": "Agência Brasil informa 15/12/2026 (contagem de 60 dias corridos); divergência resolvida pelo texto oficial, que fala em dois meses.",
+          "source_id": "ab",
+          "support": "contradiz"
+        }
+      ],
+      "id": "t6",
+      "label": "fato",
+      "status": "pendente_acesso_direto"
+    },
+    {
+      "claim": "A segunda etapa (40 horas) começa em 16/12/2027, um ano após a primeira.",
+      "essential": true,
+      "evidence": [
+        {
+          "how": "Art. 6º, II: um ano após o prazo do inciso I (cálculo da data).",
+          "source_id": "ec",
+          "support": "apoia"
+        },
+        {
+          "how": "Canal Rural: 'doze meses depois, a jornada cai para 40 horas'.",
+          "source_id": "cr",
+          "support": "apoia"
+        }
+      ],
+      "id": "t7",
+      "label": "fato",
+      "status": "pendente_acesso_direto"
+    },
+    {
+      "claim": "A redução da jornada e o descanso adicional valem para contratos vigentes, sem redução salarial nominal, proporcional ou outra, inclusive em pisos salariais (art. 2º).",
+      "essential": true,
+      "evidence": [
+        {
+          "how": "Art. 2º, conforme resumo do texto oficial.",
+          "source_id": "ec",
+          "support": "apoia"
+        }
+      ],
+      "id": "t8",
+      "label": "fato",
+      "status": "pendente_acesso_direto"
+    },
+    {
+      "claim": "Cláusulas de acordos e convenções coletivas incompatíveis com a emenda deixam de produzir efeitos 2 meses após a publicação (art. 3º).",
+      "essential": true,
+      "evidence": [
+        {
+          "how": "Art. 3º, conforme resumo do texto oficial.",
+          "source_id": "ec",
+          "support": "apoia"
+        }
+      ],
+      "id": "t9",
+      "label": "fato",
+      "status": "pendente_acesso_direto"
+    },
+    {
+      "claim": "Empregados com diploma de nível superior e salário mensal de ao menos 2,5 vezes o teto do RGPS ficam fora das regras de duração e controle de jornada, salvo opção do empregador ou previsão em acordo coletivo; o inciso XV continua valendo; empregados públicos não entram na exceção (art. 8º).",
+      "essential": false,
+      "evidence": [
+        {
+          "how": "Art. 8º e § 1º, conforme resumo do texto oficial.",
+          "source_id": "ec",
+          "support": "apoia"
+        }
+      ],
+      "id": "t10",
+      "label": "fato",
+      "status": "confirmada_primaria"
+    },
+    {
+      "claim": "Em contratos públicos vigentes com mão de obra direta (incluindo terceirizados), a redução vale após aditivo que preserve o equilíbrio econômico-financeiro, formalizado em até um ano da publicação (art. 9º).",
+      "essential": false,
+      "evidence": [
+        {
+          "how": "Art. 9º e parágrafos, conforme resumo do texto oficial.",
+          "source_id": "ec",
+          "support": "apoia"
+        }
+      ],
+      "id": "t11",
+      "label": "fato",
+      "status": "confirmada_primaria"
+    },
+    {
+      "claim": "Lei complementar poderá criar medidas transitórias para MEIs, microempresas e empresas de pequeno porte, condicionadas à manutenção do nível de emprego (art. 5º).",
+      "essential": false,
+      "evidence": [
+        {
+          "how": "Art. 5º, conforme resumo do texto oficial; trecho de busca do Planalto confirma a existência do artigo.",
+          "source_id": "ec",
+          "support": "apoia"
+        }
+      ],
+      "id": "t12",
+      "label": "fato",
+      "status": "confirmada_primaria"
+    },
+    {
+      "claim": "Jornadas já fixadas em 40 horas semanais ou menos não sofrem redução proporcional (art. 4º).",
+      "essential": false,
+      "evidence": [
+        {
+          "how": "Art. 4º, conforme resumo do texto oficial.",
+          "source_id": "ec",
+          "support": "apoia"
+        }
+      ],
+      "id": "t13",
+      "label": "fato",
+      "status": "confirmada_primaria"
+    },
+    {
+      "claim": "Um decreto publicado em edição extra do DOU em 19/11/2026 regulamenta o fim da 6x1 e fixa divisores de 210 (jornada de 42 h) e 200 (jornada de 40 h) para o cálculo do salário-hora.",
+      "essential": true,
+      "evidence": [
+        {
+          "how": "Canal Rural (resumo): decreto de 19/11, divisores 210 e 200, abrangência de urbanos, rurais e domésticos.",
+          "source_id": "cr",
+          "support": "apoia"
+        },
+        {
+          "how": "Midiamax: edição extra do DOU na quinta-feira, 19.",
+          "source_id": "mm",
+          "support": "apoia"
+        },
+        {
+          "how": "Pleno.News: decreto publicado em 19/11/2026.",
+          "source_id": "pl",
+          "support": "apoia"
+        },
+        {
+          "how": "Mercado & Consumo: divisores 210 e 200.",
+          "source_id": "me",
+          "support": "apoia"
+        }
+      ],
+      "id": "t14",
+      "label": "fato",
+      "status": "pendente_acesso_direto"
+    },
+    {
+      "claim": "O Senado aprovou a PEC em 14/10/2026, por 75 votos a 1 nos dois turnos.",
+      "essential": false,
+      "evidence": [
+        {
+          "how": "Agência Senado (leitura parcial).",
+          "source_id": "sen",
+          "support": "apoia"
+        },
+        {
+          "how": "JOTA (trecho de busca).",
+          "source_id": "jota",
+          "support": "apoia"
+        }
+      ],
+      "id": "t15",
+      "label": "fato",
+      "status": "corroborada"
+    },
+    {
+      "claim": "Cerca de 14,8 a 14,9 milhões de trabalhadores estão na escala 6x1, segundo o governo e a Agência Senado.",
+      "essential": false,
+      "evidence": [
+        {
+          "how": "Planalto: 14,9 milhões.",
+          "source_id": "pn",
+          "support": "apoia"
+        },
+        {
+          "how": "Agência Senado: cerca de 14,8 milhões.",
+          "source_id": "sen",
+          "support": "apoia"
+        }
+      ],
+      "id": "t16",
+      "label": "fato",
+      "status": "corroborada"
+    },
+    {
+      "claim": "A ata do Copom de novembro cita o fim da escala 6x1 entre os choques de oferta, pelo efeito sobre custos do trabalho.",
+      "essential": false,
+      "evidence": [
+        {
+          "how": "Parágrafo 10, item (iii), conforme leitura por resumo de ferramenta.",
+          "source_id": "ata",
+          "support": "apoia"
+        }
+      ],
+      "id": "t17",
+      "label": "fato",
+      "status": "confirmada_primaria"
+    },
+    {
+      "claim": "Antes da emenda, o limite constitucional de jornada era de 44 horas semanais.",
+      "essential": false,
+      "evidence": [
+        {
+          "how": "Planalto: queda de 44 para 42 horas.",
+          "source_id": "pn",
+          "support": "apoia"
+        },
+        {
+          "how": "Canal Rural: redução de 44 para 42 horas.",
+          "source_id": "cr",
+          "support": "apoia"
+        }
+      ],
+      "id": "t18",
+      "label": "fato",
+      "status": "corroborada"
+    },
+    {
+      "claim": "O número da PEC de origem é 221/2019.",
+      "essential": false,
+      "evidence": [
+        {
+          "how": "Agência Senado associa a emenda à PEC 221/2019; não consta do texto da emenda lido.",
+          "source_id": "sen",
+          "support": "apoia"
+        }
+      ],
+      "id": "t19",
+      "label": "fato",
+      "status": "nao_confirmada"
+    }
+  ],
+  "history": [
+    {
+      "at": "2026-12-02T00:51:12Z",
+      "event": "correção factual com fontes oficiais",
+      "roteiro": "v2"
+    },
+    {
+      "at": "2026-12-02T00:51:12Z",
+      "etapas": {
+        "editorial": true,
+        "estrutural": true,
+        "factual": true,
+        "fontes": true
+      },
+      "event": "revalidação após correção factual com fontes oficiais",
+      "gravacao": "bloqueado",
+      "roteiro": "v2"
+    },
+    {
+      "at": "2026-12-02T00:51:19Z",
+      "etapas": {
+        "editorial": true,
+        "estrutural": true,
+        "factual": true,
+        "fontes": true
+      },
+      "event": "ajuste editorial antes da primeira publicação",
+      "gravacao": "apto",
+      "roteiro": "v2"
+    },
+    {
+      "at": "2026-12-02T00:54:03Z",
+      "etapas": {
+        "editorial": true,
+        "estrutural": true,
+        "factual": true,
+        "fontes": true
+      },
+      "event": "ajuste da estimativa de duração",
+      "gravacao": "apto",
+      "roteiro": "v2"
+    },
+    {
+      "at": "2026-12-02T01:30:00Z",
+      "etapas": {
+        "editorial": true,
+        "estrutural": true,
+        "factual": false,
+        "fontes": true
+      },
+      "event": "regra de domínio crítico: acesso direto exigido (legislação)",
+      "gravacao": "bloqueado",
+      "roteiro": "v2"
+    }
+  ],
+  "id": "cf62259d2b70f8d1",
+  "schema_version": 2,
+  "sources": [
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "resumo_ferramenta",
+      "id": "ec",
+      "origem": "planalto",
+      "tipo": "primaria",
+      "title": "Planalto, Emenda Constitucional nº 141, de 16/10/2026 (texto)",
+      "url": "https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm"
+    },
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "so_snippet",
+      "id": "leg",
+      "origem": "senado-legis",
+      "tipo": "primaria",
+      "title": "Senado, Legislação: Emenda Constitucional nº 141 (publicação)",
+      "url": "https://legis.senado.leg.br/norma/44184944/publicacao/44189027"
+    },
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "so_snippet",
+      "id": "pn",
+      "origem": "planalto-noticia",
+      "tipo": "primaria",
+      "title": "Planalto, Congresso promulga emenda que aprova o fim da escala 6x1",
+      "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/10/congresso-promulga-emenda-a-constituicao-que-aprova-o-fim-da-escala-6x1"
+    },
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "so_snippet",
+      "id": "lex",
+      "origem": "lex",
+      "tipo": "secundaria",
+      "title": "Lex, EC 141 (reprodução do DOU 16/10/2026, Edição Extra-A)",
+      "url": "https://www.lex.com.br/emenda-constitucional-no-141-de-16-de-outubro-de-2026/"
+    },
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "so_snippet",
+      "id": "irib",
+      "origem": "irib",
+      "tipo": "secundaria",
+      "title": "IRIB, Emenda Constitucional n. 141 (D.O.U. 16/10/2026, Edição 196-A)",
+      "url": "https://www.irib.org.br/?p=163857"
+    },
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "parcial",
+      "id": "sen",
+      "origem": "agencia-senado",
+      "tipo": "secundaria",
+      "title": "Agência Senado, Senado aprova fim da 6x1 (13/11/2026)",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/13/senado-aprova-fim-da-6x1-e-garante-dois-dias-de-descanso-semanal"
+    },
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "parcial",
+      "id": "ab",
+      "origem": "agencia-brasil",
+      "tipo": "secundaria",
+      "title": "Agência Brasil, Saiba quando começa a valer o fim da escala 6x1",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/saiba-quando-comeca-valer-o-fim-da-escala-6-por-1"
+    },
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "resumo_ferramenta",
+      "id": "cr",
+      "origem": "canalrural",
+      "tipo": "secundaria",
+      "title": "Canal Rural, Decreto regulamenta fim da escala 6x1",
+      "url": "https://www.canalrural.com.br/diversos/decreto-regulamenta-fim-da-escala-6x1-e-inclui-empregados-rurais/"
+    },
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "so_snippet",
+      "id": "mm",
+      "origem": "midiamax",
+      "tipo": "secundaria",
+      "title": "Midiamax, DOU Extra traz decreto de regulamentação do fim da 6x1",
+      "url": "https://midiamax.com.br/brasil/2026/dou-extra-traz-decreto-regulamentacao-fim-6x1-calculo-hora-trabalho/"
+    },
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "so_snippet",
+      "id": "pl",
+      "origem": "pleno",
+      "tipo": "secundaria",
+      "title": "Pleno.News, Lula assina decreto com regras do fim da escala 6x1",
+      "url": "https://pleno.news/brasil/politica-nacional/lula-assina-decreto-com-regras-do-fim-da-escala-6x1-veja-mudancas.html"
+    },
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "so_snippet",
+      "id": "me",
+      "origem": "mercadoeconsumo",
+      "tipo": "secundaria",
+      "title": "Mercado & Consumo, DOU Extra traz decreto de regulamentação do fim da 6x1",
+      "url": "https://mercadoeconsumo.com.br/19/11/2026/economia/dou-extra-traz-decreto-de-regulamentacao-do-fim-da-6x1-com-calculo-da-hora-de-trabalho/"
+    },
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "so_snippet",
+      "id": "jota",
+      "origem": "jota",
+      "tipo": "secundaria",
+      "title": "JOTA, Senado aprova PEC que impõe fim da escala 6x1",
+      "url": "https://www.jota.info/trabalho/senado-aprova-pec-que-impoe-fim-da-escala-6x1-texto-vai-a-promulgacao"
+    },
+    {
+      "acessado_em": "2026-12-01",
+      "acesso": "resumo_ferramenta",
+      "id": "ata",
+      "origem": "bcb",
+      "tipo": "primaria",
+      "title": "Banco Central, Ata do Copom 282 (3 e 4/11/2026)",
+      "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom282-not20261104282.pdf"
+    }
+  ],
+  "validated_roteiro": "v2"
+}

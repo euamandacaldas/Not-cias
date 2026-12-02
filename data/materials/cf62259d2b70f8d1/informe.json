@@ -1,0 +1,100 @@
+{
+  "category": "trab",
+  "context": "A escala 6x1 (seis dias de trabalho e um de descanso) decorria do limite constitucional de 44 horas semanais. A emenda reduz esse limite de forma gradual e amplia o descanso semanal.",
+  "event_date": "2026-10-16",
+  "facts": [
+    "Texto oficial: a EC 141 foi promulgada em 16/10/2026, publicada em edição extra do DOU na mesma data, e altera o art. 7º da Constituição.",
+    "A nova redação fixa jornada normal de no máximo 8 horas por dia e 40 por semana, e repouso semanal remunerado de 2 dias, um deles preferencialmente aos domingos.",
+    "Transição: 42 horas semanais dois meses após a publicação (16/12/2026) e 40 horas um ano depois (16/12/2027).",
+    "Nenhuma redução salarial, inclusive de pisos, nos contratos vigentes.",
+    "Cláusulas coletivas incompatíveis perdem efeito dois meses após a publicação.",
+    "Um decreto de 19/11/2026 regulamenta o cálculo da hora de trabalho (divisor 210 para 42 horas e 200 para 40 horas).",
+    "A divergência de data entre fontes (15 ou 16/12) foi resolvida pelo texto oficial: o prazo é de dois meses, o que leva a 16/12/2026."
+  ],
+  "id": "cf62259d2b70f8d1",
+  "impacts": [
+    "Empresas devem adequar escalas e folgas já em dezembro de 2026.",
+    "Setores com funcionamento diário dependem de acordos coletivos e de compensações dentro dos limites do texto.",
+    "Pequenos negócios podem ter regras transitórias por lei complementar ainda não editada.",
+    "O Banco Central cita o fim da 6x1 entre os choques de oferta que monitora na ata do Copom."
+  ],
+  "published_date": "2026-10-16",
+  "relevance": "O governo e a Agência Senado estimam cerca de 14,8 a 14,9 milhões de trabalhadores na escala 6x1. Empresas precisam reorganizar escalas a partir de 16 de dezembro.",
+  "sensitive_domains": [
+    "legislacao"
+  ],
+  "sources": [
+    {
+      "reading": "resumo_ferramenta",
+      "title": "Planalto, Emenda Constitucional nº 141, de 16/10/2026 (texto)",
+      "url": "https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm"
+    },
+    {
+      "reading": "so_snippet",
+      "title": "Senado, Legislação: Emenda Constitucional nº 141 (publicação)",
+      "url": "https://legis.senado.leg.br/norma/44184944/publicacao/44189027"
+    },
+    {
+      "reading": "so_snippet",
+      "title": "Planalto, Congresso promulga emenda que aprova o fim da escala 6x1",
+      "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/10/congresso-promulga-emenda-a-constituicao-que-aprova-o-fim-da-escala-6x1"
+    },
+    {
+      "reading": "so_snippet",
+      "title": "Lex, EC 141 (reprodução do DOU 16/10/2026, Edição Extra-A)",
+      "url": "https://www.lex.com.br/emenda-constitucional-no-141-de-16-de-outubro-de-2026/"
+    },
+    {
+      "reading": "so_snippet",
+      "title": "IRIB, Emenda Constitucional n. 141 (D.O.U. 16/10/2026, Edição 196-A)",
+      "url": "https://www.irib.org.br/?p=163857"
+    },
+    {
+      "reading": "parcial",
+      "title": "Agência Senado, Senado aprova fim da 6x1 (13/11/2026)",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/13/senado-aprova-fim-da-6x1-e-garante-dois-dias-de-descanso-semanal"
+    },
+    {
+      "reading": "parcial",
+      "title": "Agência Brasil, Saiba quando começa a valer o fim da escala 6x1",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/saiba-quando-comeca-valer-o-fim-da-escala-6-por-1"
+    },
+    {
+      "reading": "resumo_ferramenta",
+      "title": "Canal Rural, Decreto regulamenta fim da escala 6x1",
+      "url": "https://www.canalrural.com.br/diversos/decreto-regulamenta-fim-da-escala-6x1-e-inclui-empregados-rurais/"
+    },
+    {
+      "reading": "so_snippet",
+      "title": "Midiamax, DOU Extra traz decreto de regulamentação do fim da 6x1",
+      "url": "https://midiamax.com.br/brasil/2026/dou-extra-traz-decreto-regulamentacao-fim-6x1-calculo-hora-trabalho/"
+    },
+    {
+      "reading": "so_snippet",
+      "title": "Pleno.News, Lula assina decreto com regras do fim da escala 6x1",
+      "url": "https://pleno.news/brasil/politica-nacional/lula-assina-decreto-com-regras-do-fim-da-escala-6x1-veja-mudancas.html"
+    },
+    {
+      "reading": "so_snippet",
+      "title": "Mercado & Consumo, DOU Extra traz decreto de regulamentação do fim da 6x1",
+      "url": "https://mercadoeconsumo.com.br/19/11/2026/economia/dou-extra-traz-decreto-de-regulamentacao-do-fim-da-6x1-com-calculo-da-hora-de-trabalho/"
+    },
+    {
+      "reading": "so_snippet",
+      "title": "JOTA, Senado aprova PEC que impõe fim da escala 6x1",
+      "url": "https://www.jota.info/trabalho/senado-aprova-pec-que-impoe-fim-da-escala-6x1-texto-vai-a-promulgacao"
+    },
+    {
+      "reading": "resumo_ferramenta",
+      "title": "Banco Central, Ata do Copom 282 (3 e 4/11/2026)",
+      "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom282-not20261104282.pdf"
+    }
+  ],
+  "summary": "A Emenda Constitucional 141, promulgada em 16 de outubro de 2026, acaba com a escala 6x1: garante dois dias de descanso semanal remunerado e reduz a jornada máxima em duas etapas, sem cortar salário. A primeira etapa, de 42 horas, começa em 16 de dezembro de 2026; a segunda, de 40 horas, em 16 de dezembro de 2027.",
+  "title": "Escala 6x1 acaba em etapas: o que a Emenda Constitucional 141 muda e quando",
+  "upcoming_event": "2026-12-16",
+  "verification": {
+    "note": "Texto da emenda lido no site do Planalto por ferramenta que devolve resumo, com trechos literais de busca do mesmo texto. Fontes secundárias corroboram prazos e decreto.",
+    "status": "nao_verificada"
+  }
+}

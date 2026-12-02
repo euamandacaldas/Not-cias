@@ -1,0 +1,70 @@
+{
+ "category": "eco",
+ "context": "A Selic é a taxa básica de juros da economia. O Copom decide a meta da Selic a cada cerca de 45 dias, com o objetivo de levar a inflação à meta fixada pelo Conselho Monetário Nacional.",
+ "event_date": "2026-11-04",
+ "facts": [
+  "O Copom manteve a Selic em 13,75% ao ano na 282ª reunião (3 e 4/11/2026), com votos dos sete membros a favor (ata, parágrafos 17 e 19).",
+  "A projeção do Copom para a inflação no 2º trimestre de 2028 subiu para 3,5% no cenário de referência.",
+  "O Focus projeta inflação de 5,2% em 2026 e 4,8% em 2027, segundo a ata.",
+  "Choques de oferta citados na ata: petróleo (Oriente Médio), El Niño, fim da escala 6x1 (custos do trabalho) e depreciação cambial.",
+  "O comitê diz que não reagirá aos efeitos primários desses choques, mas monitorará os de segunda ordem.",
+  "Próxima reunião: 8 e 9 de dezembro de 2026, com decisão no dia 9 (calendário do BC)."
+ ],
+ "id": "7b687595cec21a34",
+ "impacts": [
+  "Crédito e financiamentos seguem caros enquanto a Selic permanece alta.",
+  "A decisão de 9 de dezembro mostrará se o comitê retoma, mantém ou ajusta o ritmo.",
+  "A leitura do BC sobre choques de oferta influencia as expectativas de mercado."
+ ],
+ "published_date": "2026-11-04",
+ "relevance": "A Selic influencia o custo do crédito, os financiamentos e o rendimento da renda fixa. A decisão de dezembro será a última do ano.",
+ "sources": [
+  {
+   "reading": "resumo_ferramenta",
+   "title": "Banco Central, Ata da 282ª reunião do Copom (3 e 4/11/2026)",
+   "url": "https://www.bcb.gov.br/content/copom/atascopom/Copom282-not20261104282.pdf"
+  },
+  {
+   "reading": "so_snippet",
+   "title": "Banco Central, Comunicados do Copom (282ª reunião)",
+   "url": "https://www.bcb.gov.br/en/monetarypolicy/copomstatements"
+  },
+  {
+   "reading": "so_snippet",
+   "title": "Banco Central, Calendário do BCB: reuniões do Copom",
+   "url": "https://www.bcb.gov.br/en/about/bcb-calendar?agenda=Reuni%C3%B5es+do+Copom%2CRelat%C3%B3rio+de+Pol%C3%ADtica+Monet%C3%A1ria%2CAtas+e+Comunicados+do+Copom&tituloAgenda=Copom+meetings+Calendar"
+  },
+  {
+   "reading": "so_snippet",
+   "title": "Banco Central, Notas e boletins 2026 (decisões do Copom)",
+   "url": "https://www.bcb.gov.br/en/financialstability/quotations?ano=2026"
+  },
+  {
+   "reading": "so_snippet",
+   "title": "Nomad, Análise do Copom de novembro de 2026",
+   "url": "https://www.nomadglobal.com/portal/analises/analise-do-copom-novembro-de-2026"
+  },
+  {
+   "reading": "so_snippet",
+   "title": "Atlas Público, Copom mantém Selic em 13,75% por unanimidade",
+   "url": "https://atlaspublico.com.br/bcb/noticias/copom-mantem-selic-em-13-75pct-ao-ano-por-unanimidade-e-ve-99107"
+  },
+  {
+   "reading": "so_snippet",
+   "title": "Monitor Mercantil, Próxima reunião do Copom e do FOMC",
+   "url": "https://monitormercantil.com.br/proxima-reuniao-copom-fomc-2025-2026/"
+  },
+  {
+   "reading": "so_snippet",
+   "title": "Rankia, Próxima reunião do Copom e calendário",
+   "url": "https://rankia.com.br/proxima-reuniao-copom/"
+  }
+ ],
+ "summary": "O Copom manteve a Selic em 13,75% ao ano, por unanimidade, na reunião de 3 e 4 de novembro de 2026, interrompendo uma sequência de cortes. A ata lista quatro choques de oferta, entre eles o fim da escala 6x1, e o comitê diz que acompanhará os efeitos de segunda ordem. A próxima reunião é em 8 e 9 de dezembro.",
+ "title": "Copom mantém a Selic em 13,75% e cita o fim da escala 6x1 entre os choques de oferta",
+ "upcoming_event": "2026-12-09",
+ "verification": {
+  "note": "Ata lida por ferramenta que devolve resumo, com trechos literais de busca. Comunicado e calendário do BC vistos apenas em trechos de busca.",
+  "status": "confirmada_2_ou_mais_fontes"
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "A": 0.3,
+  "I": 0.25,
+  "C": 0.2,
+  "T": 0.15,
+  "N": 0.1,
+  "max_age_h": 48,
+  "upcoming_days": 14,
+  "lease_s": 1800,
+  "max_attempts": 3,
+  "batch_limit": 5
+}

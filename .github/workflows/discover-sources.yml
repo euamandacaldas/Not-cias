@@ -1,0 +1,24 @@
+name: discover-sources
+# Descobre e valida feeds das fontes candidatas. Só feeds validados viram operacionais.
+on:
+  schedule:
+    - cron: "30 6 * * 0"       # domingos 06:30 UTC
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: { group: radar-state, cancel-in-progress: false }
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/discover_sources.py
+      - name: resumo no log
+        run: python3 -c "import json;d=json.load(open('state/source_discovery.json'));print(d['operacionais'],'operacionais de',d['total']);print(d['cobertura_por_categoria'])"
+      - name: gravar relatório
+        run: |
+          git config user.name radar-bot; git config user.email radar-bot@users.noreply.github.com
+          git add state
+          git diff --cached --quiet || git commit -m "descoberta de fontes $(date -u +%F)"
+          git pull --rebase origin main && git push

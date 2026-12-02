@@ -1,0 +1,15 @@
+# segredos e arquivos locais: nunca versionar
+.env
+.env.*
+*.pem
+*.key
+secrets/
+.dev.vars
+__pycache__/
+*.pyc
+.wrangler/
+node_modules/
+site/data.json
+site/index.html
+site/data.enc.json
+site/archive/

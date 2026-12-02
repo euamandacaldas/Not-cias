@@ -1,0 +1,55 @@
+{
+  "type": "object",
+  "required": [
+    "id",
+    "source_id",
+    "title",
+    "url",
+    "collected_at",
+    "provenance",
+    "access"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{16}$"
+    },
+    "source_id": {
+      "type": "string",
+      "minLength": 2
+    },
+    "title": {
+      "type": "string",
+      "minLength": 5
+    },
+    "url": {
+      "type": "string",
+      "pattern": "^https://"
+    },
+    "collected_at": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d\\d-\\d\\dT"
+    },
+    "published_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "access": {
+      "type": "string",
+      "enum": [
+        "integral",
+        "parcial"
+      ]
+    },
+    "provenance": {
+      "type": "string",
+      "enum": [
+        "rss",
+        "websearch_sessao",
+        "fixture"
+      ]
+    }
+  }
+}

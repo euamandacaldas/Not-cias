@@ -1,0 +1,82 @@
+{
+  "sources": [
+    {
+      "id": "agencia-senado",
+      "name": "Agência Senado",
+      "category": "trab",
+      "kind": "pagina",
+      "reliability": "alta",
+      "verification": {
+        "status": "aprovada_com_restricao",
+        "how": "página lida via WebFetch em 2026-12-01",
+        "rss": "nao_verificado",
+        "terms": "nao_verificado"
+      }
+    },
+    {
+      "id": "agencia-brasil",
+      "name": "Agência Brasil",
+      "category": "trab",
+      "kind": "pagina",
+      "reliability": "alta",
+      "verification": {
+        "status": "aprovada_com_restricao",
+        "how": "página lida via WebFetch em 2026-12-01",
+        "rss": "nao_verificado",
+        "terms": "nao_verificado"
+      }
+    },
+    {
+      "id": "bcb-copom",
+      "name": "Banco Central, atas do Copom",
+      "category": "eco",
+      "kind": "pdf",
+      "reliability": "alta",
+      "verification": {
+        "status": "aprovada_com_restricao",
+        "how": "PDF da ata lido via WebFetch em 2026-12-01",
+        "rss": "nao_verificado",
+        "terms": "nao_verificado"
+      }
+    },
+    {
+      "id": "techcrunch",
+      "name": "TechCrunch",
+      "category": "ia",
+      "kind": "rss",
+      "reliability": "media",
+      "verification": {
+        "status": "nao_verificada",
+        "how": "acesso bloqueado pela allowlist da sessão; coberto só por agregadores",
+        "rss": "nao_verificado",
+        "terms": "nao_verificado"
+      }
+    },
+    {
+      "id": "arxiv-cs-ai",
+      "name": "arXiv cs.AI",
+      "category": "ia",
+      "kind": "rss",
+      "reliability": "alta",
+      "verification": {
+        "status": "nao_verificada",
+        "how": "shell sem acesso à rede de fontes; verificar no Actions",
+        "rss": "nao_verificado",
+        "terms": "nao_verificado"
+      }
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News World",
+      "category": "geo",
+      "kind": "rss",
+      "reliability": "alta",
+      "verification": {
+        "status": "nao_verificada",
+        "how": "idem",
+        "rss": "nao_verificado",
+        "terms": "nao_verificado"
+      }
+    }
+  ]
+}

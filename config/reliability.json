@@ -1,0 +1,15 @@
+{
+ "min_access_primary": "resumo_ferramenta",
+ "min_access_corroboration": "resumo_ferramenta",
+ "dominios_criticos": [
+  "legislacao",
+  "saude",
+  "ciencia"
+ ],
+ "categorias_criticas": {
+  "saude": "saude"
+ },
+ "min_access_critico": "parcial",
+ "exigir_evidencia_critico": true,
+ "_nota": "Níveis: nao_acessada < so_snippet < resumo_ferramenta < parcial < integral. Para afirmações ESSENCIAIS de domínios críticos (legislação, saúde, ciência) resumo de ferramenta NÃO basta: exige-se fonte primária com acesso direto (parcial/integral), arquivo de evidência com SHA-256 em data/materials/<id>/evidencias/ (obtido pelo GitHub Actions: scripts/fetch_evidence.py) e um trecho literal verificável no arquivo. Corroboração por secundárias não substitui."
+}

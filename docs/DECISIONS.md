@@ -1,0 +1,23 @@
+# Registro de decisoes (incremental)
+- D-01 Categorias da POC: IA, Economia/Geopolitica, Trabalhista/Saude (spec 2 ampliou a recomendacao). Ajuste.
+- D-02 Repositorio privado novo, so RADAR. Pendente: criacao pelo usuario.
+- D-03 Publicacao 08h BRT = 11:00 UTC, gate no servidor (build_site/publishable), multi-slot idempotente.
+- D-04 Testar tarefa em nuvem Claude Code primeiro, depois Cowork. Pendente: depende do usuario.
+- D-05 Escrita so neste repo, so em claude/*; main protegido.
+- D-06 Cloudflare Pages + Access (plano B: artefato privado do Claude). Protecao NAO validada.
+- D-07 Travas: creditos extras OFF, sem cartao no GitHub, sem chave de API; consumo medido manualmente.
+- Notas: sem banco; sem claude -p/Agent SDK (pool de uso incerto); GitHub Pages privado exige plano pago.
+- Identidade: sem verde em nenhuma forma; cores só como tokens CSS; status positivo = azul + ícone + texto (teste automático).
+- Confiabilidade: estado de cada afirmação é calculado a partir de evidências (nunca digitado); níveis de acesso honestos (leituras via ferramenta = `resumo_ferramenta`); limiares em `config/reliability.json`.
+- Gravação: só "apto" se estrutura, fontes, fatos e editorial passam e o roteiro validado é o mais recente. Revisão humana fica registrada como pendente.
+- Segurança: `claude/*` só altera caminhos de conteúdo (`check_branch_paths.py`); deploy bloqueado até `RADAR_PROTECAO_VALIDADA=true`; plano B = site cifrado no cliente (PBKDF2 600k + AES-256-GCM).
+- Fontes: só viram "operacionais" após validação automática (`discover_sources.py`); o resto é "candidata".
+- Coleta a cada 2h para preservar os ~2.000 min/mês de Actions do plano Free de repositório privado.
+- Fila por etapas (informe → entenda_explique → checagem): o mesmo item atravessa os lotes 18h/23h/04h; `concluido` só via `queue_ctl.py finish` após avaliação; incompleto = `bloqueado`; rascunho nunca aparece como material pronto.
+- Edição busca dados do item em qualquer data, nos metadados da fila e no informe (sem KeyError entre dias); itens já publicados em edição anterior não voltam.
+- Branches claude/*: integrados por workflow do `main` (agendado), que trata o branch como dados; allowlist + denylist + imutabilidade + sem symlinks; fila mesclada semanticamente; `aprovacao.json` nunca vem de branch.
+- Implantação: casca sem conteúdo por padrão; conteúdo só com senha (cifrado) ou Access comprovado por sondagem anônima; verificação pós-deploy com reversão para a casca.
+- Publicação 08h: job inicia 07h50 e espera 11:00 UTC; slots redundantes saem cedo se já publicado; atraso medido pela primeira publicação e exibido.
+- Domínios críticos (legislação, saúde, ciência): afirmação essencial exige fonte primária com acesso direto (parcial/integral), arquivo de evidência com SHA-256 e trecho literal verificável. Aptidão técnica, verificação factual e aprovação humana são conceitos separados.
+- Histórico: `archive/<data>.json` (ou `.enc.json`) com todas as versões da edição e todos os roteiros; carregado sob demanda.
+- Coleta a cada 3h; estimativa de minutos em `config/custos.json` + `scripts/estimate_actions_cost.py` (alvo ≤ 80% da franquia).

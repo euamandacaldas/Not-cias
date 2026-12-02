@@ -1,0 +1,100 @@
+{
+  "alerts": [
+    "1 material(is) bloqueado(s) para gravação por falta de sustentação factual.",
+    "Revisão humana do conteúdo pendente: sua avaliação."
+  ],
+  "changelog": [
+    {
+      "at": "2026-12-02T00:53:58Z",
+      "reason": "Correção factual dos três materiais com fontes primárias; resolvida a data de início de 16/12; removida a alegação não confirmada sobre a OpenAI.",
+      "version": 2
+    },
+    {
+      "at": "2026-12-02T00:54:03Z",
+      "reason": "Correção factual dos três materiais com fontes primárias; resolvida a data de início de 16/12; removida a alegação não confirmada sobre a OpenAI.",
+      "version": 3
+    },
+    {
+      "at": "2026-12-02T01:03:14Z",
+      "reason": "Correção factual dos três materiais com fontes primárias; resolvida a data de início de 16/12; removida a alegação não confirmada sobre a OpenAI.",
+      "version": 4
+    },
+    {
+      "at": "2026-12-02T10:00:00Z",
+      "reason": "Nova regra de domínio crítico: o material do 6x1 (legislação) fica bloqueado para gravação até haver leitura direta do texto oficial; aprovação técnica, verificação factual e aprovação humana passam a ser etapas separadas.",
+      "version": 5
+    }
+  ],
+  "consumo": {
+    "nota": "Sem medição nesta sessão; ver relatório de testes.",
+    "tipo": "nao_medido"
+  },
+  "counts": {
+    "acontecimentos": 6,
+    "aptos_gravacao": 2,
+    "bloqueados": 1,
+    "coletados": 14,
+    "com_material": 3,
+    "duplicatas": 2,
+    "liberados_para_gravar": 0,
+    "na_fila": 3,
+    "pendentes": 0,
+    "unicos": 12
+  },
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T10:00:00Z",
+  "items": [
+    {
+      "aprovacao_humana": "pendente",
+      "category": "ia",
+      "gravacao": "apto",
+      "id": "16cdbdbe845ab6eb",
+      "leitura_min": 6,
+      "material_state": "completo",
+      "origem_data": "2026-12-01",
+      "queue_stage": "checagem",
+      "queue_state": "concluido",
+      "rank": 1,
+      "roteiro_min": 4.5,
+      "score": 81.8,
+      "title": "Anthropic adia o treinamento do próximo modelo e Amodei propõe regras para a IA",
+      "verificacao": "confirmada_2_ou_mais_fontes"
+    },
+    {
+      "aprovacao_humana": "pendente",
+      "category": "eco",
+      "gravacao": "apto",
+      "id": "7b687595cec21a34",
+      "leitura_min": 5,
+      "material_state": "completo",
+      "origem_data": "2026-12-01",
+      "queue_stage": "checagem",
+      "queue_state": "concluido",
+      "rank": 2,
+      "roteiro_min": 3.7,
+      "score": 74.0,
+      "title": "Copom mantém a Selic em 13,75% e cita o fim da escala 6x1 entre os choques de oferta",
+      "verificacao": "confirmada_2_ou_mais_fontes"
+    },
+    {
+      "aprovacao_humana": "pendente",
+      "category": "trab",
+      "gravacao": "bloqueado",
+      "id": "cf62259d2b70f8d1",
+      "leitura_min": 7,
+      "material_state": "completo",
+      "origem_data": "2026-12-01",
+      "queue_stage": "checagem",
+      "queue_state": "bloqueado",
+      "rank": 3,
+      "roteiro_min": 4.5,
+      "score": 74.0,
+      "title": "Escala 6x1 acaba em etapas: o que a Emenda Constitucional 141 muda e quando",
+      "verificacao": "nao_verificada"
+    }
+  ],
+  "publish_at": "2026-12-02T11:00:00Z",
+  "status": "parcial",
+  "summary": "Edição de 02/12: 3 de 3 notícias com material, 2 aptas para gravação. Destaques: Anthropic adia o treinamento do próximo modelo e Amodei propõe regras para a IA; Copom mantém a Selic em 13,75% e cita o fim da escala 6x1 entre os choques de oferta; Escala 6x1 acaba em etapas: o que a Emenda Constitucional 141 muda e quando.",
+  "version": 5
+}

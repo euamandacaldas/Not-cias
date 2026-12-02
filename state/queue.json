@@ -1,0 +1,59 @@
+{
+ "items": {
+  "16cdbdbe845ab6eb": {
+   "attempts": 1,
+   "error": null,
+   "history": [],
+   "lease_until": null,
+   "meta": {
+    "category": "ia",
+    "date": "2026-12-01"
+   },
+   "priority": 81.8,
+   "produced_by": "sessao_interativa",
+   "stage": "checagem",
+   "state": "concluido"
+  },
+  "7b687595cec21a34": {
+   "attempts": 1,
+   "error": null,
+   "history": [],
+   "lease_until": null,
+   "meta": {
+    "category": "eco",
+    "date": "2026-12-01"
+   },
+   "priority": 74.0,
+   "produced_by": "sessao_interativa",
+   "stage": "checagem",
+   "state": "concluido"
+  },
+  "825112161de6fecd": {
+   "attempts": 0,
+   "error": "Página agregadora de calendário, não é notícia; a informação (reunião de 8 e 9/12) foi incorporada ao material do Copom e confirmada no calendário oficial do BC.",
+   "history": [],
+   "lease_until": null,
+   "meta": {
+    "category": "eco",
+    "date": "2026-12-01"
+   },
+   "priority": 51.5,
+   "stage": "informe",
+   "state": "descartado"
+  },
+  "cf62259d2b70f8d1": {
+   "attempts": 1,
+   "error": "acesso direto à fonte oficial pendente (domínio crítico: legislação)",
+   "history": [],
+   "lease_until": null,
+   "meta": {
+    "category": "trab",
+    "date": "2026-12-01"
+   },
+   "priority": 74.0,
+   "produced_by": "sessao_interativa",
+   "stage": "checagem",
+   "state": "bloqueado"
+  }
+ }
+}
