@@ -1,0 +1,173 @@
+{
+  "atualizado_em": "2026-12-02T01:50:41Z",
+  "sources": [
+    {
+      "category": "ia",
+      "feed_url": "https://rss.arxiv.org/rss/cs.AI",
+      "id": "arxiv-cs-ai",
+      "kind": "rss",
+      "name": "arXiv cs.AI",
+      "reliability": "alta",
+      "verification": {
+        "how": "feed validado em 2026-12-02T01:50:41Z: HTTP 200, rss, última publicação 2026-12-01T05:00:00Z",
+        "rss": "validado",
+        "status": "aprovada_automatica",
+        "terms": "nao_verificado"
+      }
+    },
+    {
+      "category": "ia",
+      "feed_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "id": "mit-tr-ia",
+      "kind": "rss",
+      "name": "MIT Technology Review IA",
+      "reliability": "alta",
+      "verification": {
+        "how": "feed validado em 2026-12-02T01:50:41Z: HTTP 200, rss, última publicação 2026-12-01T15:00:00Z",
+        "rss": "validado",
+        "status": "aprovada_automatica",
+        "terms": "nao_verificado"
+      }
+    },
+    {
+      "category": "tec",
+      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "id": "ars-technica",
+      "kind": "rss",
+      "name": "Ars Technica",
+      "reliability": "media",
+      "verification": {
+        "how": "feed validado em 2026-12-02T01:50:41Z: HTTP 200, rss, última publicação 2026-12-01T22:51:08Z",
+        "rss": "validado",
+        "status": "aprovada_automatica",
+        "terms": "nao_verificado"
+      }
+    },
+    {
+      "category": "tec",
+      "feed_url": "https://www.theverge.com/rss/index.xml",
+      "id": "the-verge",
+      "kind": "rss",
+      "name": "The Verge",
+      "reliability": "media",
+      "verification": {
+        "how": "feed validado em 2026-12-02T01:50:41Z: HTTP 200, atom, última publicação 2026-12-01T22:59:01Z",
+        "rss": "validado",
+        "status": "aprovada_automatica",
+        "terms": "nao_verificado"
+      }
+    },
+    {
+      "category": "eco",
+      "feed_url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
+      "id": "agencia-brasil-geral",
+      "kind": "rss",
+      "name": "Agência Brasil",
+      "reliability": "alta",
+      "verification": {
+        "how": "feed validado em 2026-12-02T01:50:41Z: HTTP 200, rss, última publicação 2026-12-02T00:37:00Z",
+        "rss": "validado",
+        "status": "aprovada_automatica",
+        "terms": "nao_verificado"
+      }
+    },
+    {
+      "category": "trab",
+      "feed_url": "https://www12.senado.leg.br/noticias/RSS",
+      "id": "agencia-senado",
+      "kind": "rss",
+      "name": "Agência Senado",
+      "reliability": "alta",
+      "verification": {
+        "how": "feed validado em 2026-12-02T01:50:41Z: HTTP 200, rss, última publicação 2026-12-01T21:15:40Z",
+        "rss": "validado",
+        "status": "aprovada_automatica",
+        "terms": "nao_verificado"
+      }
+    },
+    {
+      "category": "civil",
+      "feed_url": "https://cbic.org.br/feed/",
+      "id": "cbic",
+      "kind": "rss",
+      "name": "CBIC",
+      "reliability": "media",
+      "verification": {
+        "how": "feed validado em 2026-12-02T01:50:41Z: HTTP 200, rss, última publicação 2026-12-01T23:09:37Z",
+        "rss": "validado",
+        "status": "aprovada_automatica",
+        "terms": "nao_verificado"
+      }
+    },
+    {
+      "category": "civil",
+      "feed_url": "https://sindusconsp.com.br/feed/",
+      "id": "sinduscon-sp",
+      "kind": "rss",
+      "name": "SindusCon-SP",
+      "reliability": "media",
+      "verification": {
+        "how": "feed validado em 2026-12-02T01:50:41Z: HTTP 200, rss, última publicação 2026-12-01T14:29:26Z",
+        "rss": "validado",
+        "status": "aprovada_automatica",
+        "terms": "nao_verificado"
+      }
+    },
+    {
+      "category": "saude",
+      "feed_url": "https://www.gov.br/saude/pt-br/assuntos/noticias/noticias/atom.xml",
+      "id": "ms-noticias",
+      "kind": "rss",
+      "name": "Ministério da Saúde",
+      "reliability": "alta",
+      "verification": {
+        "how": "feed validado em 2026-12-02T01:50:41Z: HTTP 200, atom, última publicação 2026-11-30T23:28:17Z",
+        "rss": "validado",
+        "status": "aprovada_automatica",
+        "terms": "nao_verificado"
+      }
+    },
+    {
+      "category": "geo",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "id": "bbc-world",
+      "kind": "rss",
+      "name": "BBC News Mundo/World",
+      "reliability": "alta",
+      "verification": {
+        "how": "feed validado em 2026-12-02T01:50:41Z: HTTP 200, rss, última publicação 2026-12-01T22:32:29Z",
+        "rss": "validado",
+        "status": "aprovada_automatica",
+        "terms": "nao_verificado"
+      }
+    },
+    {
+      "category": "geo",
+      "feed_url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "id": "un-news",
+      "kind": "rss",
+      "name": "ONU News",
+      "reliability": "alta",
+      "verification": {
+        "how": "feed validado em 2026-12-02T01:50:41Z: HTTP 200, rss, última publicação 2026-12-01T12:00:00Z",
+        "rss": "validado",
+        "status": "aprovada_automatica",
+        "terms": "nao_verificado"
+      }
+    },
+    {
+      "category": "cult",
+      "feed_url": "https://www.theguardian.com/culture/rss",
+      "id": "guardian-culture",
+      "kind": "rss",
+      "name": "The Guardian Culture",
+      "reliability": "alta",
+      "verification": {
+        "how": "feed validado em 2026-12-02T01:50:41Z: HTTP 200, rss, última publicação 2026-12-01T21:38:42Z",
+        "rss": "validado",
+        "status": "aprovada_automatica",
+        "terms": "nao_verificado"
+      }
+    }
+  ]
+}

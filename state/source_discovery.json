@@ -1,0 +1,700 @@
+{
+  "candidatas": 12,
+  "cobertura_por_categoria": {
+    "civil": 2,
+    "cult": 1,
+    "eco": 1,
+    "geo": 2,
+    "ia": 2,
+    "saude": 1,
+    "tec": 2,
+    "trab": 1
+  },
+  "executado_em": "2026-12-02T01:50:41Z",
+  "fontes": [
+    {
+      "categoria": "ia",
+      "feed_url": "https://rss.arxiv.org/rss/cs.AI",
+      "formato": "rss",
+      "homepage": "https://arxiv.org/list/cs.AI/recent",
+      "id": "arxiv-cs-ai",
+      "motivo": null,
+      "ms": 64,
+      "nome": "arXiv cs.AI",
+      "pagina_inicial": null,
+      "robots": "nao_verificado",
+      "status": "operacional",
+      "tentativas": [
+        {
+          "erro": null,
+          "formato": "rss",
+          "http": 200,
+          "idade_dias": 0.9,
+          "itens": 872,
+          "motivo": null,
+          "ms": 64,
+          "origem": "palpite",
+          "ultima_publicacao": "2026-12-01T05:00:00Z",
+          "url": "https://rss.arxiv.org/rss/cs.AI",
+          "valido": true
+        }
+      ],
+      "termos_de_uso": "nao_verificado",
+      "ultima_publicacao": "2026-12-01T05:00:00Z"
+    },
+    {
+      "categoria": "ia",
+      "feed_url": null,
+      "formato": null,
+      "homepage": "https://techcrunch.com/category/artificial-intelligence/",
+      "id": "techcrunch-ia",
+      "motivo": "HTTPError 403",
+      "ms": null,
+      "nome": "TechCrunch IA",
+      "pagina_inicial": {
+        "erro": "HTTPError 403",
+        "http": 403,
+        "ms": 25,
+        "url": "https://techcrunch.com/category/artificial-intelligence/"
+      },
+      "robots": "nao_verificado",
+      "status": "candidata",
+      "tentativas": [
+        {
+          "erro": "HTTPError 403",
+          "formato": null,
+          "http": 403,
+          "itens": 0,
+          "motivo": "HTTPError 403",
+          "ms": 22,
+          "origem": "palpite",
+          "ultima_publicacao": null,
+          "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+          "valido": false
+        }
+      ],
+      "termos_de_uso": "nao_verificado",
+      "ultima_publicacao": null
+    },
+    {
+      "categoria": "ia",
+      "feed_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "formato": "rss",
+      "homepage": "https://www.technologyreview.com/topic/artificial-intelligence/",
+      "id": "mit-tr-ia",
+      "motivo": null,
+      "ms": 113,
+      "nome": "MIT Technology Review IA",
+      "pagina_inicial": null,
+      "robots": "nao_verificado",
+      "status": "operacional",
+      "tentativas": [
+        {
+          "erro": null,
+          "formato": "rss",
+          "http": 200,
+          "idade_dias": 0.5,
+          "itens": 10,
+          "motivo": null,
+          "ms": 113,
+          "origem": "palpite",
+          "ultima_publicacao": "2026-12-01T15:00:00Z",
+          "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+          "valido": true
+        }
+      ],
+      "termos_de_uso": "nao_verificado",
+      "ultima_publicacao": "2026-12-01T15:00:00Z"
+    },
+    {
+      "categoria": "tec",
+      "feed_url": "https://feeds.arstechnica.com/arstechnica/index",
+      "formato": "rss",
+      "homepage": "https://arstechnica.com/",
+      "id": "ars-technica",
+      "motivo": null,
+      "ms": 70,
+      "nome": "Ars Technica",
+      "pagina_inicial": null,
+      "robots": "nao_verificado",
+      "status": "operacional",
+      "tentativas": [
+        {
+          "erro": null,
+          "formato": "rss",
+          "http": 200,
+          "idade_dias": 0.1,
+          "itens": 20,
+          "motivo": null,
+          "ms": 70,
+          "origem": "palpite",
+          "ultima_publicacao": "2026-12-01T22:51:08Z",
+          "url": "https://feeds.arstechnica.com/arstechnica/index",
+          "valido": true
+        }
+      ],
+      "termos_de_uso": "nao_verificado",
+      "ultima_publicacao": "2026-12-01T22:51:08Z"
+    },
+    {
+      "categoria": "tec",
+      "feed_url": "https://www.theverge.com/rss/index.xml",
+      "formato": "atom",
+      "homepage": "https://www.theverge.com/",
+      "id": "the-verge",
+      "motivo": null,
+      "ms": 98,
+      "nome": "The Verge",
+      "pagina_inicial": null,
+      "robots": "nao_verificado",
+      "status": "operacional",
+      "tentativas": [
+        {
+          "erro": null,
+          "formato": "atom",
+          "http": 200,
+          "idade_dias": 0.1,
+          "itens": 10,
+          "motivo": null,
+          "ms": 98,
+          "origem": "palpite",
+          "ultima_publicacao": "2026-12-01T22:59:01Z",
+          "url": "https://www.theverge.com/rss/index.xml",
+          "valido": true
+        }
+      ],
+      "termos_de_uso": "nao_verificado",
+      "ultima_publicacao": "2026-12-01T22:59:01Z"
+    },
+    {
+      "categoria": "eco",
+      "feed_url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
+      "formato": "rss",
+      "homepage": "https://agenciabrasil.ebc.com.br/",
+      "id": "agencia-brasil-geral",
+      "motivo": null,
+      "ms": 301,
+      "nome": "Agência Brasil",
+      "pagina_inicial": null,
+      "robots": "nao_verificado",
+      "status": "operacional",
+      "tentativas": [
+        {
+          "erro": null,
+          "formato": "rss",
+          "http": 200,
+          "idade_dias": 0.1,
+          "itens": 10,
+          "motivo": null,
+          "ms": 301,
+          "origem": "palpite",
+          "ultima_publicacao": "2026-12-02T00:37:00Z",
+          "url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
+          "valido": true
+        }
+      ],
+      "termos_de_uso": "nao_verificado",
+      "ultima_publicacao": "2026-12-02T00:37:00Z"
+    },
+    {
+      "categoria": "eco",
+      "feed_url": null,
+      "formato": null,
+      "homepage": "https://www.bcb.gov.br/",
+      "id": "bcb",
+      "motivo": "nenhum feed encontrado na página inicial",
+      "ms": null,
+      "nome": "Banco Central do Brasil",
+      "pagina_inicial": {
+        "erro": null,
+        "http": 200,
+        "ms": 921,
+        "url": "https://www.bcb.gov.br/"
+      },
+      "robots": "nao_verificado",
+      "status": "candidata",
+      "tentativas": [],
+      "termos_de_uso": "nao_verificado",
+      "ultima_publicacao": null
+    },
+    {
+      "categoria": "eco",
+      "feed_url": null,
+      "formato": null,
+      "homepage": "https://agenciadenoticias.ibge.gov.br/",
+      "id": "ibge-noticias",
+      "motivo": "nenhum feed encontrado na página inicial",
+      "ms": null,
+      "nome": "IBGE Agência de Notícias",
+      "pagina_inicial": {
+        "erro": "HTTPError 403",
+        "http": 403,
+        "ms": 33,
+        "url": "https://agenciadenoticias.ibge.gov.br/"
+      },
+      "robots": "nao_verificado",
+      "status": "candidata",
+      "tentativas": [],
+      "termos_de_uso": "nao_verificado",
+      "ultima_publicacao": null
+    },
+    {
+      "categoria": "trab",
+      "feed_url": "https://www12.senado.leg.br/noticias/RSS",
+      "formato": "rss",
+      "homepage": "https://www12.senado.leg.br/noticias",
+      "id": "agencia-senado",
+      "motivo": null,
+      "ms": 1408,
+      "nome": "Agência Senado",
+      "pagina_inicial": {
+        "erro": null,
+        "http": 200,
+        "ms": 1529,
+        "url": "https://www12.senado.leg.br/noticias"
+      },
+      "robots": "nao_verificado",
+      "status": "operacional",
+      "tentativas": [
+        {
+          "erro": null,
+          "formato": "rss",
+          "http": 200,
+          "idade_dias": 0.2,
+          "itens": 15,
+          "motivo": null,
+          "ms": 1408,
+          "origem": "autodescoberta",
+          "ultima_publicacao": "2026-12-01T21:15:40Z",
+          "url": "https://www12.senado.leg.br/noticias/RSS",
+          "valido": true
+        }
+      ],
+      "termos_de_uso": "nao_verificado",
+      "ultima_publicacao": "2026-12-01T21:15:40Z"
+    },
+    {
+      "categoria": "trab",
+      "feed_url": null,
+      "formato": null,
+      "homepage": "https://www.camara.leg.br/noticias/",
+      "id": "agencia-camara",
+      "motivo": "nenhum feed encontrado na página inicial",
+      "ms": null,
+      "nome": "Agência Câmara de Notícias",
+      "pagina_inicial": {
+        "erro": null,
+        "http": 200,
+        "ms": 1550,
+        "url": "https://www.camara.leg.br/noticias/"
+      },
+      "robots": "nao_verificado",
+      "status": "candidata",
+      "tentativas": [],
+      "termos_de_uso": "nao_verificado",
+      "ultima_publicacao": null
+    },
+    {
+      "categoria": "rh",
+      "feed_url": null,
+      "formato": null,
+      "homepage": "https://www.gov.br/trabalho-e-emprego/pt-br",
+      "id": "mte",
+      "motivo": "nenhum feed encontrado na página inicial",
+      "ms": null,
+      "nome": "Ministério do Trabalho e Emprego",
+      "pagina_inicial": {
+        "erro": null,
+        "http": 200,
+        "ms": 1930,
+        "url": "https://www.gov.br/trabalho-e-emprego/pt-br"
+      },
+      "robots": "nao_verificado",
+      "status": "candidata",
+      "tentativas": [],
+      "termos_de_uso": "nao_verificado",
+      "ultima_publicacao": null
+    },
+    {
+      "categoria": "rh",
+      "feed_url": null,
+      "formato": null,
+      "homepage": "https://www.tst.jus.br/",
+      "id": "tst",
+      "motivo": "nenhum feed encontrado na página inicial",
+      "ms": null,
+      "nome": "Tribunal Superior do Trabalho",
+      "pagina_inicial": {
+        "erro": null,
+        "http": 202,
+        "ms": 179,
+        "url": "https://www.tst.jus.br/"
+      },
+      "robots": "nao_verificado",
+      "status": "candidata",
+      "tentativas": [],
+      "termos_de_uso": "nao_verificado",
+      "ultima_publicacao": null
+    },
+    {
+      "categoria": "psi",
+      "feed_url": null,
+      "formato": null,
+      "homepage": "https://www.apa.org/news",
+      "id": "apa-news",
+      "motivo": "nenhum feed encontrado na página inicial",
+      "ms": null,
+      "nome": "American Psychological Association",
+      "pagina_inicial": {
+        "erro": null,
+        "http": 200,
+        "ms": 819,
+        "url": "https://www.apa.org/news"
+      },
+      "robots": "nao_verificado",
+      "status": "candidata",
+      "tentativas": [],
+      "termos_de_uso": "nao_verificado",
+      "ultima_publicacao": null
+    },
+    {
+      "categoria": "psi",
+      "feed_url": null,
+      "formato": null,
+      "homepage": "https://www.nimh.nih.gov/news",
+      "id": "nimh-news",
+      "motivo": "nenhum feed encontrado na página inicial",
+      "ms": null,
+      "nome": "NIMH",
+      "pagina_inicial": {
+        "erro": null,
+        "http": 200,
+        "ms": 444,
+        "url": "https://www.nimh.nih.gov/news"
+      },
+      "robots": "nao_verificado",
+      "status": "candidata",
+      "tentativas": [],
+      "termos_de_uso": "nao_verificado",
+      "ultima_publicacao": null
+    },
+    {
+      "categoria": "civil",
+      "feed_url": "https://cbic.org.br/feed/",
+      "formato": "rss",
+      "homepage": "https://cbic.org.br/",
+      "id": "cbic",
+      "motivo": null,
+      "ms": 1718,
+      "nome": "CBIC",
+      "pagina_inicial": {
+        "erro": null,
+        "http": 200,
+        "ms": 1677,
+        "url": "https://cbic.org.br/"
+      },
+      "robots": "nao_verificado",
+      "status": "operacional",
+      "tentativas": [
+        {
+          "erro": null,
+          "formato": "rss",
+          "http": 200,
+          "idade_dias": 0.1,
+          "itens": 50,
+          "motivo": null,
+          "ms": 1718,
+          "origem": "autodescoberta",
+          "ultima_publicacao": "2026-12-01T23:09:37Z",
+          "url": "https://cbic.org.br/feed/",
+          "valido": true
+        }
+      ],
+      "termos_de_uso": "nao_verificado",
+      "ultima_publicacao": "2026-12-01T23:09:37Z"
+    },
+    {
+      "categoria": "civil",
+      "feed_url": "https://sindusconsp.com.br/feed/",
+      "formato": "rss",
+      "homepage": "https://sindusconsp.com.br/",
+      "id": "sinduscon-sp",
+      "motivo": null,
+      "ms": 1085,
+      "nome": "SindusCon-SP",
+      "pagina_inicial": {
+        "erro": null,
+        "http": 200,
+        "ms": 605,
+        "url": "https://sindusconsp.com.br/"
+      },
+      "robots": "nao_verificado",
+      "status": "operacional",
+      "tentativas": [
+        {
+          "erro": null,
+          "formato": "rss",
+          "http": 200,
+          "idade_dias": 0.5,
+          "itens": 6,
+          "motivo": null,
+          "ms": 1085,
+          "origem": "autodescoberta",
+          "ultima_publicacao": "2026-12-01T14:29:26Z",
+          "url": "https://sindusconsp.com.br/feed/",
+          "valido": true
+        }
+      ],
+      "termos_de_uso": "nao_verificado",
+      "ultima_publicacao": "2026-12-01T14:29:26Z"
+    },
+    {
+      "categoria": "saude",
+      "feed_url": "https://www.gov.br/saude/pt-br/assuntos/noticias/noticias/atom.xml",
+      "formato": "atom",
+      "homepage": "https://www.gov.br/saude/pt-br/assuntos/noticias",
+      "id": "ms-noticias",
+      "motivo": null,
+      "ms": 587,
+      "nome": "Ministério da Saúde",
+      "pagina_inicial": {
+        "erro": null,
+        "http": 200,
+        "ms": 1343,
+        "url": "https://www.gov.br/saude/pt-br/assuntos/noticias"
+      },
+      "robots": "nao_verificado",
+      "status": "operacional",
+      "tentativas": [
+        {
+          "erro": null,
+          "formato": "rss",
+          "http": 200,
+          "itens": 0,
+          "motivo": "feed sem itens com título e link",
+          "ms": 579,
+          "origem": "autodescoberta",
+          "ultima_publicacao": null,
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/noticias/RSS",
+          "valido": false
+        },
+        {
+          "erro": null,
+          "formato": "rss",
+          "http": 200,
+          "itens": 0,
+          "motivo": "feed sem itens com título e link",
+          "ms": 581,
+          "origem": "autodescoberta",
+          "ultima_publicacao": null,
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/noticias/rss.xml",
+          "valido": false
+        },
+        {
+          "erro": null,
+          "formato": "atom",
+          "http": 200,
+          "idade_dias": 1.1,
+          "itens": 15,
+          "motivo": null,
+          "ms": 587,
+          "origem": "autodescoberta",
+          "ultima_publicacao": "2026-11-30T23:28:17Z",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/noticias/atom.xml",
+          "valido": true
+        }
+      ],
+      "termos_de_uso": "nao_verificado",
+      "ultima_publicacao": "2026-11-30T23:28:17Z"
+    },
+    {
+      "categoria": "saude",
+      "feed_url": null,
+      "formato": null,
+      "homepage": "https://www.who.int/news",
+      "id": "who-news",
+      "motivo": "HTTPError 403",
+      "ms": null,
+      "nome": "OMS",
+      "pagina_inicial": {
+        "erro": "HTTPError 403",
+        "http": 403,
+        "ms": 190,
+        "url": "https://www.who.int/news"
+      },
+      "robots": "nao_verificado",
+      "status": "candidata",
+      "tentativas": [
+        {
+          "erro": "HTTPError 403",
+          "formato": null,
+          "http": 403,
+          "itens": 0,
+          "motivo": "HTTPError 403",
+          "ms": 177,
+          "origem": "palpite",
+          "ultima_publicacao": null,
+          "url": "https://www.who.int/rss-feeds/news-english.xml",
+          "valido": false
+        }
+      ],
+      "termos_de_uso": "nao_verificado",
+      "ultima_publicacao": null
+    },
+    {
+      "categoria": "saude",
+      "feed_url": null,
+      "formato": null,
+      "homepage": "https://agencia.fapesp.br/",
+      "id": "agencia-fapesp",
+      "motivo": "nenhum feed encontrado na página inicial",
+      "ms": null,
+      "nome": "Agência FAPESP",
+      "pagina_inicial": {
+        "erro": null,
+        "http": 200,
+        "ms": 1022,
+        "url": "https://agencia.fapesp.br/"
+      },
+      "robots": "nao_verificado",
+      "status": "candidata",
+      "tentativas": [],
+      "termos_de_uso": "nao_verificado",
+      "ultima_publicacao": null
+    },
+    {
+      "categoria": "geo",
+      "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "formato": "rss",
+      "homepage": "https://www.bbc.com/news/world",
+      "id": "bbc-world",
+      "motivo": null,
+      "ms": 229,
+      "nome": "BBC News Mundo/World",
+      "pagina_inicial": null,
+      "robots": "nao_verificado",
+      "status": "operacional",
+      "tentativas": [
+        {
+          "erro": null,
+          "formato": "rss",
+          "http": 200,
+          "idade_dias": 0.1,
+          "itens": 25,
+          "motivo": null,
+          "ms": 229,
+          "origem": "palpite",
+          "ultima_publicacao": "2026-12-01T22:32:29Z",
+          "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+          "valido": true
+        }
+      ],
+      "termos_de_uso": "nao_verificado",
+      "ultima_publicacao": "2026-12-01T22:32:29Z"
+    },
+    {
+      "categoria": "geo",
+      "feed_url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "formato": "rss",
+      "homepage": "https://news.un.org/en/",
+      "id": "un-news",
+      "motivo": null,
+      "ms": 83,
+      "nome": "ONU News",
+      "pagina_inicial": null,
+      "robots": "nao_verificado",
+      "status": "operacional",
+      "tentativas": [
+        {
+          "erro": null,
+          "formato": "rss",
+          "http": 200,
+          "idade_dias": 0.6,
+          "itens": 30,
+          "motivo": null,
+          "ms": 83,
+          "origem": "palpite",
+          "ultima_publicacao": "2026-12-01T12:00:00Z",
+          "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+          "valido": true
+        }
+      ],
+      "termos_de_uso": "nao_verificado",
+      "ultima_publicacao": "2026-12-01T12:00:00Z"
+    },
+    {
+      "categoria": "geo",
+      "feed_url": null,
+      "formato": null,
+      "homepage": "https://www.dw.com/en/top-stories/s-9097",
+      "id": "dw",
+      "motivo": "nenhum feed encontrado na página inicial",
+      "ms": null,
+      "nome": "Deutsche Welle",
+      "pagina_inicial": {
+        "erro": null,
+        "http": 200,
+        "ms": 819,
+        "url": "https://www.dw.com/en/top-stories/s-9097"
+      },
+      "robots": "nao_verificado",
+      "status": "candidata",
+      "tentativas": [],
+      "termos_de_uso": "nao_verificado",
+      "ultima_publicacao": null
+    },
+    {
+      "categoria": "cult",
+      "feed_url": "https://www.theguardian.com/culture/rss",
+      "formato": "rss",
+      "homepage": "https://www.theguardian.com/culture",
+      "id": "guardian-culture",
+      "motivo": null,
+      "ms": 434,
+      "nome": "The Guardian Culture",
+      "pagina_inicial": null,
+      "robots": "nao_verificado",
+      "status": "operacional",
+      "tentativas": [
+        {
+          "erro": null,
+          "formato": "rss",
+          "http": 200,
+          "idade_dias": 0.2,
+          "itens": 26,
+          "motivo": null,
+          "ms": 434,
+          "origem": "palpite",
+          "ultima_publicacao": "2026-12-01T21:38:42Z",
+          "url": "https://www.theguardian.com/culture/rss",
+          "valido": true
+        }
+      ],
+      "termos_de_uso": "nao_verificado",
+      "ultima_publicacao": "2026-12-01T21:38:42Z"
+    },
+    {
+      "categoria": "cult",
+      "feed_url": null,
+      "formato": null,
+      "homepage": "https://www.bbc.com/culture",
+      "id": "bbc-culture",
+      "motivo": "nenhum feed encontrado na página inicial",
+      "ms": null,
+      "nome": "BBC Culture",
+      "pagina_inicial": {
+        "erro": null,
+        "http": 200,
+        "ms": 815,
+        "url": "https://www.bbc.com/culture"
+      },
+      "robots": "nao_verificado",
+      "status": "candidata",
+      "tentativas": [],
+      "termos_de_uso": "nao_verificado",
+      "ultima_publicacao": null
+    }
+  ],
+  "operacionais": 12,
+  "total": 24
+}
